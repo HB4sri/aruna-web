@@ -6,7 +6,7 @@
 
 ## Gizlilik politikası
 
-**Sürüm:** 1.7 · **Yürürlük:** 8 Kasım 2026
+**Sürüm:** 1.8 · **Yürürlük:** 12 Kasım 2026
 **İletişim:** support@hb4.aleeas.com
 
 ### Özet
@@ -158,8 +158,8 @@ yedekler, elle aldığınız yedekler ve geri yüklemeden önce alınan güvenli
 biri, alındığı andaki günlüğünüzün bir kopyasıdır: notlarınız (kilitli notlarınız dâhil),
 görselleriniz, ses kayıtlarınız, ayarlarınız ve profil görseliniz. Yedeklerim uygulamanın özel
 alanında, Android'in kendi yedeğine (Google Drive) ve cihazdan cihaza aktarıma almadığı bir
-klasördedir. Aruna oradaki yedekleri ayrıca şifrelemez; canlı veritabanıyla aynı korumaya
-sahiptirler ("Cihazda koruma"). Dış klasöre yazılan kopyalar ise bu alanın dışında, seçtiğiniz
+klasördedir. Aruna oradaki yedekleri ayrıca şifrelemez; bu yedekler canlı veritabanıyla aynı korumaya
+sahiptir ("Cihazda koruma"). Dış klasöre yazılan kopyalar ise bu alanın dışında, seçtiğiniz
 klasörde durur ("Verinin cihazınızdan çıkabileceği durumlar"). Aruna yedekler hakkında kısa
 kayıtlar da tutar: her yedeğin zamanı, boyutu, not ve medya sayıları ve ona verdiğiniz ad; bir
 yedeği en son ne zaman ve nereye çıkardığınız (seçtiğiniz uygulamanın ya da kaydettiğiniz
@@ -216,9 +216,9 @@ edilmez. Yeni bir cihaza geçerken işletim sisteminin cihazdan cihaza aktarım�
 üreticilerin cihazlarında Aruna'nın verisini taşıyabilir; bunu siz ve işletim sistemi
 başlatırsınız, Aruna değil. Böyle bir aktarımda notlarınız, medyanız (nota kaydedilmeyi
 bekleyen görseller dâhil), ayarlarınız ve PIN'in özeti taşınır; Yedeklerim'deki yedekler
-taşınmaz, çünkü Android'in bu aktarıma almadığı bir klasörde dururlar. Kurtarma anahtarınız ve
-kayıtlı yedek parolanız da taşınmaz, çünkü eski cihazın anahtar deposuna bağlıdırlar ve yeni
-cihazda okunamazlar; dış klasörü de yeni cihazda yeniden seçersiniz. Aruna kurtarma anahtarının
+taşınmaz, çünkü Android'in bu aktarıma almadığı bir klasörde durur. Kurtarma anahtarınız ve
+kayıtlı yedek parolanız da taşınmaz, çünkü eski cihazın anahtar deposuna bağlıdır ve yeni
+cihazda okunamaz; dış klasörü de yeni cihazda yeniden seçersiniz. Aruna kurtarma anahtarının
 durumunu açılışta fark eder ve size söyler; Güvenlik ve gizlilik ayarlarında kimliğinizi
 doğruladıktan sonra yeni bir kurtarma anahtarı oluşturursunuz, PIN'iniz değişmez. Verinizi
 kendiniz taşımanın güvenilir yolu, paylaştığınız ya da kaydettiğiniz bir yedektir.
@@ -443,8 +443,8 @@ Yedekler'den topluca silebilirsiniz; Depolama'dan bütün notları kalıcı olar
 
 Aruna, hiçbir nota bağlı olmayan görsel ve ses dosyalarını (örneğin yarıda kalmış bir işlemden
 kalanları) hemen silmez: önce en az 30 gün ayrı bir klasörde bekletir. Bu sürede bir nota
-yeniden bağlanırlarsa (örneğin bir geri yüklemeyle) yerlerine dönerler; bağlanmazlarsa
-silinirler. Kamerayla çekip henüz nota kaydetmediğiniz görseller bunun dışındadır: bütün
+yeniden bağlanan dosya (örneğin bir geri yüklemeyle) yerine döner; bağlanmayan
+silinir. Kamerayla çekip henüz nota kaydetmediğiniz görseller bunun dışındadır: bütün
 notları ya da bütün görselleri silmek de onlara dokunmaz, siz karar verene kadar dururlar
 ("Görsellerin üst verisi").
 
@@ -479,7 +479,7 @@ değişiklik o sürümün notlarında da yazılır.
 
 ## Privacy Policy
 
-**Version:** 1.7 · **Effective:** 8 November 2026
+**Version:** 1.8 · **Effective:** 12 November 2026
 **Contact:** support@hb4.aleeas.com
 
 ### Summary
