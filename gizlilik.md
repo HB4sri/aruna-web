@@ -6,7 +6,7 @@
 
 ## Gizlilik politikası
 
-**Sürüm:** 1.8 · **Yürürlük:** 12 Kasım 2026
+**Sürüm:** 1.9 · **Yürürlük:** yayın günü yazılacak
 **İletişim:** support@hb4.aleeas.com
 
 ### Özet
@@ -14,13 +14,13 @@
 Aruna ücretsizdir. Reklam, ücretli özellik, abonelik ya da uygulama içi satın alma yoktur.
 Aruna hesap istemez ve bir sunucuya bağlanmaz. İnternet izni de istemez.
 
-Yazdıklarınız, görselleriniz ve ses kayıtlarınız cihazınızda kalır. Cihazınızdan yalnızca
+Yazdıklarınız, görselleriniz, ses kayıtlarınız ve alışkanlıklarınız cihazınızda kalır. Cihazınızdan yalnızca
 sizin seçtiğiniz yollarla çıkar: bir yedeği paylaştığınızda ya da kaydettiğinizde, yedekler
 için bir dış klasör seçtiğinizde, bir şeyi paylaştığınızda ya da kopyaladığınızda ve yeni bir
 cihaza geçerken Android'in aktarımını kullandığınızda. Otomatik yedekler cihazınızın içinde
 durur; dış klasör seçtiyseniz her birinin şifreli bir kopyası oraya da yazılır.
 
-**Notlarınızı göremem.** Notlarınızdan yalnızca bana kendiniz gönderdiğinizi görürüm; örneğin
+**Notlarınızı ve alışkanlıklarınızı göremem.** Bunlardan yalnızca bana kendiniz gönderdiğinizi görürüm; örneğin
 bir sorunu göstermek için yolladığınız bir notu ya da ekran görüntüsünü. Bu yalnızca Aruna
 için geçerlidir. Yazarken kullandığınız klavye ayrı bir uygulamadır ve yazdıklarınızdan ne
 öğrendiği onun kendi kurallarına bağlıdır (aşağıda, "Ne görürüm, ne göremem").
@@ -31,13 +31,15 @@ Bu politika, Aruna (paket adı `com.hb4sri.aruna`) Android uygulaması için ge�
 
 Aruna'yı ben geliştiriyorum ve Google Play üzerinden dağıtıyorum. Aşağıda, bir geliştirici
 olarak neyi görebildiğimi ve neyi göremediğimi 3 grupta yazıyorum. Her maddede bunun sizin
-bir eyleminize bağlı olup olmadığı ve içinde not içeriği bulunup bulunmadığı da yazıyor.
+bir eyleminize bağlı olup olmadığı ve içinde not ya da alışkanlık içeriği bulunup bulunmadığı
+da yazıyor.
 
 #### Göremediklerim
 
-- **Cihazınızdaki notlarınız.** Başlıkları, yazıları, görselleri, çizimleri, ses kayıtları,
-  etiketleri ve ruh hâlleri. Aruna'nın internet izni olmadığı için uygulama bunların hiçbirini
-  internet üzerinden bana ya da başka bir yere gönderemez.
+- **Cihazınızdaki notlarınız ve alışkanlıklarınız.** Notların başlıkları, yazıları, görselleri,
+  çizimleri, ses kayıtları, etiketleri ve ruh hâlleri; alışkanlıkların adları, planları ve
+  işaretleri. Aruna'nın internet izni olmadığı için uygulama bunların hiçbirini internet
+  üzerinden bana ya da başka bir yere gönderemez.
 - **PIN'iniz, kurtarma anahtarınız ve yedek parolanız.** Aruna üçünü de yalnızca cihazınızda
   saklar (PIN'in kendisini değil, özetini; yedek parolasını da yalnızca kaydetmeyi seçerseniz)
   ve yedeklere koymaz.
@@ -70,7 +72,7 @@ bir eyleminize bağlı olup olmadığı ve içinde not içeriği bulunup bulunma
 #### Siz bir şey yapmadan Google Play'in bana gösterdikleri
 
 Aruna'yı Google Play'den kurduğunuz için Google, Play Console'da bana bazı bilgiler gösterir.
-Bunları Aruna değil Google toplar ve hiçbirinde not içeriği yoktur.
+Bunları Aruna değil Google toplar ve hiçbirinde not ya da alışkanlık içeriği yoktur.
 
 - **Kurulum istatistikleri.** Kaç kişinin kurduğu ve kaldırdığı; ülke, dil, Android sürümü,
   cihaz modeli ve operatöre göre toplam sayılar.
@@ -148,6 +150,14 @@ ve süreleri, oluşturduğunuz etiketler ve renkleri. Kamerayla çektiğiniz ve 
 kaydetmediğiniz bir görsel de siz karar verene kadar burada bekler ("Görsellerin üst
 verisi").
 
+**Alışkanlıklarınız:** her alışkanlığın adı ve türü (yapmak ya da bırakmak istediğiniz bir şey,
+süreli hedef, sayılı hedef ya da yazma hedefi). Sıklığı ya da hedef sayısı ve dönemi, başlangıç
+ve varsa bitiş tarihi, kilit durumu, arşive aldıysanız arşivlenme zamanı, listedeki sırası,
+oluşturulma ve son değiştirilme zamanı. Yazdığınız planlar (ne zaman yapacağınız ya da
+bırakmak istediğiniz şeyin yerine ne yapacağınız), hatırlatma saati ve bildirimde adının
+görünüp görünmeyeceği. İşaretlediğiniz her gün için o günün sayısı ve işaretin son
+değiştiği an saklanır. Yazma hedefinin günleri ayrıca saklanmaz, notlarınızdan hesaplanır.
+
 **Profiliniz ve ayarlarınız:** uygulamaya verdiğiniz ad ve seçtiyseniz profil görseliniz;
 tema, renk, yazı tipi ve yazı boyutu, dil, bildirim ve gizlilik tercihleri; kendi yazdığınız
 hatırlatıcı metni, ruh hâllerine verdiğiniz adlar ve renkler, çizimde kaydettiğiniz favori
@@ -155,13 +165,13 @@ renkler, son aramalarınız ve çöp kutusunun saklama süresi.
 
 **Yedekleriniz:** Yedekleme ve geri yükleme sayfasındaki Yedeklerim bölümünde otomatik
 yedekler, elle aldığınız yedekler ve geri yüklemeden önce alınan güvenlik yedekleri durur. Her
-biri, alındığı andaki günlüğünüzün bir kopyasıdır: notlarınız (kilitli notlarınız dâhil),
-görselleriniz, ses kayıtlarınız, ayarlarınız ve profil görseliniz. Yedeklerim uygulamanın özel
+biri, alındığı andaki günlüğünüzün bir kopyasıdır: notlarınız ve alışkanlıklarınız (kilitli
+olanlar dâhil), görselleriniz, ses kayıtlarınız, ayarlarınız ve profil görseliniz. Yedeklerim uygulamanın özel
 alanında, Android'in kendi yedeğine (Google Drive) ve cihazdan cihaza aktarıma almadığı bir
 klasördedir. Aruna oradaki yedekleri ayrıca şifrelemez; bu yedekler canlı veritabanıyla aynı korumaya
 sahiptir ("Cihazda koruma"). Dış klasöre yazılan kopyalar ise bu alanın dışında, seçtiğiniz
 klasörde durur ("Verinin cihazınızdan çıkabileceği durumlar"). Aruna yedekler hakkında kısa
-kayıtlar da tutar: her yedeğin zamanı, boyutu, not ve medya sayıları ve ona verdiğiniz ad; bir
+kayıtlar da tutar: her yedeğin zamanı, boyutu, not, alışkanlık ve medya sayıları, ona verdiğiniz ad; bir
 yedeği en son ne zaman ve nereye çıkardığınız (seçtiğiniz uygulamanın ya da kaydettiğiniz
 yerin adı); seçtiyseniz dış klasörün adresi ve adı; otomatik yedeklerin ve yedekle ilgili
 hatırlatmaların zamanları; günlüğünüzün değişip değişmediğini anlamaya yarayan ve içinden
@@ -201,12 +211,13 @@ erişemez) ve isterseniz kurduğunuz uygulama kilidi.
 
 Uygulama kilidi PIN ya da cihazınızın biyometrisiyle açılır ve seçtiğiniz süre sonunda
 kendiliğinden kilitlenir. Uygulama kilidi açıkken Android 13 ve üstünde "son uygulamalar"
-listesi Aruna'nın ekranını ön izleme olarak göstermez. Notları tek tek de kilitleyebilirsiniz.
+listesi Aruna'nın ekranını ön izleme olarak göstermez. Notları ve alışkanlıkları tek tek de
+kilitleyebilirsiniz.
 
 **Biyometrik veriniz uygulamaya hiç gelmez.** Parmak izinizi ya da yüzünüzü Android doğrular;
 Aruna yalnızca "doğrulandı" ya da "doğrulanmadı" sonucunu görür.
 
-Kilitli bir notun içeriği ekrandayken uygulama ekran görüntüsünü, ekran kaydını ve "son
+Kilitli bir notun ya da alışkanlığın içeriği ekrandayken uygulama ekran görüntüsünü, ekran kaydını ve "son
 uygulamalar" ön izlemesini engeller; bu koruma varsayılan olarak açıktır ve ayardan
 kapatılabilir. Uygulamanın tamamı için de ayrı bir koruma anahtarı vardır ve varsayılanı
 kapalıdır.
@@ -214,7 +225,7 @@ kapalıdır.
 **Android'in bulut yedeği uygulamada kapalıdır:** verileriniz Google Drive yedeğine dâhil
 edilmez. Yeni bir cihaza geçerken işletim sisteminin cihazdan cihaza aktarımı ise bazı
 üreticilerin cihazlarında Aruna'nın verisini taşıyabilir; bunu siz ve işletim sistemi
-başlatırsınız, Aruna değil. Böyle bir aktarımda notlarınız, medyanız (nota kaydedilmeyi
+başlatırsınız, Aruna değil. Böyle bir aktarımda notlarınız, alışkanlıklarınız, medyanız (nota kaydedilmeyi
 bekleyen görseller dâhil), ayarlarınız ve PIN'in özeti taşınır; Yedeklerim'deki yedekler
 taşınmaz, çünkü Android'in bu aktarıma almadığı bir klasörde durur. Kurtarma anahtarınız ve
 kayıtlı yedek parolanız da taşınmaz, çünkü eski cihazın anahtar deposuna bağlıdır ve yeni
@@ -233,7 +244,7 @@ görürüm, ne göremem").
 Yazı tipleri uygulamanın içine gömülüdür ve çalışırken ağdan yazı tipi indirme kapalıdır.
 Uygulama cihazınızdan kişisel veri okumaz. Görünüm ve zamanlama için sistem ayarlarınızdan
 yararlanır: dil, açık ya da koyu tema, animasyon ölçekleri ve hareketi azaltma gibi görünüm
-tercihleri, açtıysanız sistemin renk paleti ve hatırlatıcıları doğru saatte kurmak için saat
+tercihleri, açtıysanız sistemin renk paleti ve bildirimleri doğru saatte kurmak için saat
 diliminiz. Aruna'nın geliştirici seçeneklerini açtıysanız bir tanılama ekranı cihazınızın
 üreticisini ve modelini de gösterir; bu bilgi saklanmaz ve gönderilmez. Yedekleme için
 cihazınızdaki boş yeri ve ekran kilidi kurulu olup olmadığını da okur. Bunların hiçbiri
@@ -251,13 +262,13 @@ kendi iç izni dışında hepsi izin listesinde görünür ("Kendiniz doğrulay�
 İstenen izinler ve nedenleri:
 
 - `RECORD_AUDIO` - nota ses kaydı eklemek için; ilk kayıtta sorulur.
-- `POST_NOTIFICATIONS` - hatırlatıcıyı ve anı bildirimini gösterebilmek için; birini ilk
-  açtığınızda sorulur (Android 13 ve üstünde; daha eski sürümlerde bu izin sorulmaz).
+- `POST_NOTIFICATIONS` - hatırlatıcıyı, anı bildirimini ve alışkanlık hatırlatmalarını
+  gösterebilmek için; birini ilk açtığınızda sorulur (Android 13 ve üstünde; daha eski
+  sürümlerde bu izin sorulmaz).
 - `USE_BIOMETRIC` - uygulama kilidini parmak izi ya da yüzle açmak için; kurulumda verilir.
-- `RECEIVE_BOOT_COMPLETED` - cihaz yeniden başladığında bekleyen hatırlatıcıları yeniden
-  kurmak için; kurulumda verilir. Android bu izni "başlangıçta çalıştırma" diye anar; Aruna o
-  anda yalnızca hatırlatıcıları yeniden kurar ve arka planda sürekli çalışan bir hizmeti
-  yoktur.
+- `RECEIVE_BOOT_COMPLETED` - cihaz yeniden başladığında bekleyen bildirimleri yeniden kurmak
+  için; kurulumda verilir. Android bu izni "başlangıçta çalıştırma" diye anar; Aruna o anda
+  yalnızca bildirimleri yeniden kurar ve arka planda sürekli çalışan bir hizmeti yoktur.
 - `VIBRATE` - bildirim titreşimi ve dokunma geri bildirimi için; kurulumda verilir.
 
 Kullanılan kütüphanelerin eklediği 2 izin daha pakettedir: `USE_FINGERPRINT` (biyometri
@@ -288,9 +299,10 @@ Bir izni vermezseniz yalnızca o özellik çalışmaz; uygulamanın kalanı çal
 
 ### Bildirimler
 
-2 tür bildirim vardır: kurduğunuz hatırlatıcılar ve geçmiş yıllarda aynı güne
-yazdıklarınızı hatırlatan anı bildirimi. Hatırlatıcı, kendi yazdığınız metni ya da
-uygulamanın hazır metinlerinden birini gösterir.
+3 tür bildirim vardır: kurduğunuz hatırlatıcılar, geçmiş yıllarda aynı güne yazdıklarınızı
+hatırlatan anı bildirimi ve alışkanlıklarınız için saat seçtiğinizde kurulan alışkanlık
+hatırlatmaları. Hatırlatıcı, kendi yazdığınız metni ya da uygulamanın hazır metinlerinden
+birini gösterir.
 
 Anı bildirimi varsayılan olarak notunuzdan hiçbir şey göstermez; "Geçen yıl bugün" gibi bir
 başlık ve "Bugüne denk düşen bir anın var" gibi bir metin taşır. Notunuzdan bir parça
@@ -298,17 +310,26 @@ göstermesini ayardan açabilirsiniz. Açarsanız o parçanın kilit ekranında 
 görünmeyeceğini Android'in kilit ekranı ayarı belirler: cihazınızda ekran kilidi varsa ve
 kilit ekranınız hassas içeriği gizleyecek şekilde ayarlıysa parça ancak kilit açılınca
 görünür; kilit ekranınız bildirimlerin tüm içeriğini gösteriyorsa parça kilit ekranında da
-görünür. Hatırlatıcının metni de aynı ayara göre görünür.
+görünür. Hatırlatıcının ve alışkanlık hatırlatmasının metni de aynı ayara göre görünür.
 
 **Kilitli notlar anı bildirimine hiçbir koşulda girmez** ve bildirimdeki "ve N tane daha"
 sayısına bile katılmaz. İçerik ayarının açık olması bunu değiştirmez.
+
+Alışkanlık hatırlatması varsayılan olarak alışkanlığın adını göstermez; "Bugün için bir
+alışkanlığın var" gibi genel bir metin taşır. Adını ve "Ne zaman?" planını göstermesi için o
+alışkanlıkta "Bildirimde adı göster"i açabilirsiniz. **Kilitli bir alışkanlığın hatırlatması
+bu ayar açık olsa da her zaman genel metni gösterir.**
+
+Kurulan bir bildirimin metni, gösterilene ya da iptal edilene kadar uygulamanın özel alanında
+saklanır. Bu yüzden "Bildirimde adı göster" açık bir alışkanlığın adı ve planı, kurulu
+bildirimler için orada da durur; kilitli bir alışkanlığın adı oraya hiç yazılmaz.
 
 Bildirimler kesin alarm iznini kullanmaz; sistem onları uygun bir anda gösterir. Bildirimler
 cihazınızın içinde üretilir, bir sunucudan gelmez.
 
 ### Verinin cihazınızdan çıkabileceği durumlar
 
-Günlük içeriğiniz cihazınızdan yalnızca sizin seçtiğiniz 4 yolla çıkar. Uygulama
+Günlük içeriğiniz ve alışkanlıklarınız cihazınızdan yalnızca sizin seçtiğiniz 4 yolla çıkar. Uygulama
 kendiliğinden hiçbir veri göndermez; dış klasörü açtıysanız kopyaları yalnızca o klasöre
 yazar.
 
@@ -327,9 +348,10 @@ aitse ya da onu başka bir uygulama eşitliyorsa kopyalar oradan o uygulamanın 
 çıkar; Kaydet ile pencerede başka bir uygulamanın yerini seçtiğinizde de dosyaya o uygulamanın
 kuralları uygulanır.
 
-Paylaş ve Kaydet'te yedek varsayılan olarak her şeyi taşır. Kilitli olmayan notlarınız her
-zaman girer; kilitli notlarınızı, görsellerinizi, ses kayıtlarınızı ve uygulama ayarlarınızı
-(adınız ve profil görseliniz dâhil) dışarıda bırakabilirsiniz. Aruna'da PIN kurduysanız Paylaş
+Paylaş ve Kaydet'te yedek varsayılan olarak her şeyi taşır. Kilitli olmayan notlarınız ve
+alışkanlıklarınız her zaman girer; kilitli notlarınızı ve alışkanlıklarınızı, görsellerinizi,
+ses kayıtlarınızı ve uygulama ayarlarınızı (adınız ve profil görseliniz dâhil) dışarıda
+bırakabilirsiniz. Aruna'da PIN kurduysanız Paylaş
 ya da Kaydet'e dokunduğunuzda ve dış klasörü açarken ya da değiştirirken kimliğiniz
 doğrulanır; dış klasöre her otomatik yedekte yazılan kopyalar için yeniden sorulmaz. **Yedeği
 parolayla korumak varsayılan seçenektir:** parolanızdan 600.000 turluk bir anahtar türetilir
@@ -339,7 +361,8 @@ tarihi ve saati bulunur; yedeğe ad verdiyseniz Paylaş ve Kaydet'te o ad da bul
 siz belirlersiniz; kaydetmeyi seçerseniz Aruna onu yalnızca cihazınızda saklar ("Cihazınızda
 ne saklanıyor"), seçmezseniz saklamaz. Parolayı kaybederseniz dosya açılamaz. Parola
 korumasını kapatırsanız dosya düz bir ZIP olarak yazılır ve onu açan herkes içini görebilir.
-Dış klasöre giden kopyalar her zaman tam yedektir (kilitli notlarınız ve ayarlarınız dâhil) ve
+Dış klasöre giden kopyalar her zaman tam yedektir (kilitli notlarınız, kilitli alışkanlıklarınız
+ve ayarlarınız dâhil) ve
 kayıtlı yedek parolanızla şifrelenir. Güvenlik anahtarlarınız (PIN'in özeti ve kurtarma
 anahtarınız) ve yedek parolanız yedeğe girmez. Dışarı çıkan dosya sizindir; nereye
 taşıyacağınıza siz karar verirsiniz.
@@ -351,13 +374,15 @@ girer; görselleri dosya olarak eklenir. PDF'te de tarih, ruh hâli ve etiketler
 kaydının kendisi PDF'e girmez, yalnızca süresi yazar. Uygulamaya bir ad verdiyseniz PDF'in
 sağ üst köşesinde "Ayşe'nin notlarından" gibi bir sahiplik satırı bulunur ve ad, belgenin
 bilgilerindeki "yazar" alanına da yazılır. PDF'in dosya adında notun başlığı ve tarihi
-bulunur. "Ruh hâlini gizle" ayarı açıksa ruh hâli ne yazıya ne PDF'e girer. Editörde bir
-notun başlığını seçtiğinizde açılan menüden seçili metni başka bir uygulamaya da
-gönderebilirsiniz ("Paylaş" ya da cihazınızdaki çeviri gibi bir uygulama).
+bulunur. "Ruh hâlini gizle" ayarı açıksa ruh hâli ne yazıya ne PDF'e girer. Bir notun
+başlığını editörde, bir alışkanlığın adını ya da planını düzenleme sayfasında seçtiğinizde
+açılan menüden seçili metni başka bir uygulamaya da gönderebilirsiniz ("Paylaş" ya da
+cihazınızdaki çeviri gibi bir uygulama).
 
-**3. Kopyalama.** Bir notun metnini seçip kopyaladığınızda ya da uygulamadaki bir kopyalama
-düğmesine bastığınızda (bağlantı, kurtarma anahtarı, tanılama kaydı, destek adresi) metin
-cihazınızın panosuna gider; oradan nereye yapıştıracağınıza siz karar verirsiniz. Kurtarma
+**3. Kopyalama.** Bir notun metnini ya da bir alışkanlığın adını ve planını seçip
+kopyaladığınızda metin cihazınızın panosuna gider. Uygulamadaki kopyalama düğmeleri de
+(bağlantı, kurtarma anahtarı, tanılama kaydı, destek adresi) metni panoya yazar. Oradan nereye
+yapıştıracağınıza siz karar verirsiniz. Kurtarma
 anahtarı panoya hassas içerik olarak işaretlenerek yazılır; Android 13 ve üstü onu kopyalama ön izlemesinde göstermez.
 
 **4. Cihazdan cihaza aktarım.** Yeni bir cihaza geçerken Android'in aktarımını başlatırsanız
@@ -421,7 +446,12 @@ kopyaları için aşağıya bakın). Her cihazda olduğu gibi, cihazınızın ha
 eski izlerini bir süre tutabilir; bu izlere başka uygulamalar ulaşamaz ve cihazınız şifreliyse
 onlar da şifreli durur.
 
-Kalıcı olarak silinen bir not, daha önce alınmış yedeklerde durmaya devam eder:
+Sildiğiniz bir alışkanlık onayınızdan sonra işaretleriyle birlikte hemen kalıcı olarak silinir;
+alışkanlıklar çöp kutusuna gitmez. Aruna onları da veritabanı dosyasından siler ve
+boşalan yerin üzerine yazar. Depolama'dan bütün notları silmek alışkanlıklarınıza dokunmaz;
+yalnızca yazma hedefinin günleri notlarınızdan hesaplandığı için sıfırlanır.
+
+Kalıcı olarak silinen bir not ya da alışkanlık, daha önce alınmış yedeklerde durmaya devam eder:
 Yedeklerim'deki otomatik yedeklerde yeni otomatik yedekler onların yerini alana kadar, geri
 yüklemeden önce alınan güvenlik yedeğinde bir sonraki geri yüklemeye kadar, elle aldığınız
 yedeklerde ve ad verdiğiniz yedeklerde siz silene kadar. Günlüğünüz düzenli değiştikçe
@@ -429,7 +459,7 @@ otomatik yedeklerin yenilenmesi yaklaşık 2 aya kadar sürer; otomatik yedek ya
 değiştiğinde alındığı için seyrek yazdığınızda ya da otomatik yedeği kapattığınızda eski
 yedekler daha uzun yerinde kalır.
 
-Silinen not dış klasördeki kopyalarda da durur: dış klasör açıkken Aruna'nın döngüsü onları
+Silinen not ya da alışkanlık dış klasördeki kopyalarda da durur: dış klasör açıkken Aruna'nın döngüsü onları
 yenileyene kadar; klasörü kapattıysanız, değiştirdiyseniz ya da erişim kesildikten sonra
 yeniden seçtiyseniz oradaki eski kopyalarda siz silene kadar. Paylaştığınız ya da
 kaydettiğiniz yedeklerde de siz silene kadar durur. Paylaştığınız bir yedeğin kopyası, alıcı
@@ -479,7 +509,7 @@ değişiklik o sürümün notlarında da yazılır.
 
 ## Privacy Policy
 
-**Version:** 1.8 · **Effective:** 12 November 2026
+**Version:** 1.9 · **Effective:** publication day to be added
 **Contact:** support@hb4.aleeas.com
 
 ### Summary
@@ -487,13 +517,13 @@ değişiklik o sürümün notlarında da yazılır.
 Aruna is free. It has no ads, paid features, subscriptions or in-app purchases. Aruna does not
 ask for an account, does not connect to a server and does not ask for the internet permission.
 
-What you write, your images and your audio recordings stay on your device. They leave your
+What you write, your images, your audio recordings and your habits stay on your device. They leave your
 device only in ways you choose: when you share or save a backup, when you choose an external
 folder for backups, when you share or copy something, and when you use Android's transfer
 while moving to a new device. Automatic backups stay inside your device; if you chose an
 external folder, an encrypted copy of each one is also written there.
 
-**I cannot see your entries.** Of your entries, I only see what you send me yourself, for
+**I cannot see your entries or habits.** Of these, I only see what you send me yourself, for
 example an entry or a screenshot you send to show me a problem. This applies only to Aruna.
 The keyboard you type with is a separate app, and what it learns from your typing depends on
 its own rules (see "What I can and cannot see" below).
@@ -504,13 +534,14 @@ This policy applies to the Aruna Android app (package `com.hb4sri.aruna`).
 
 I develop Aruna and distribute it through Google Play. Below, I list in three groups what I
 can and cannot see as the developer. Each item also says whether it depends on something you
-do and whether it contains the content of your entries.
+do and whether it contains the content of your entries or habits.
 
 #### What I cannot see
 
-- **Your entries on your device:** their titles, text, images, drawings, audio recordings,
-  tags and moods. Because Aruna has no internet permission, the app cannot send any of them
-  over the internet to me or anywhere else.
+- **Your entries and habits on your device:** the entries' titles, text, images, drawings,
+  audio recordings, tags and moods; the habits' names, plans and marks. Because Aruna has no
+  internet permission, the app cannot send any of them over the internet to me or anywhere
+  else.
 - **Your PIN, your recovery key and your backup password.** Aruna stores all three only on
   your device (not the PIN itself, only its hash; and the backup password only if you choose
   to save it) and does not put them in backups.
@@ -543,7 +574,8 @@ do and whether it contains the content of your entries.
 #### What Google Play shows me without you doing anything
 
 Because you installed Aruna from Google Play, Google shows me some information in the Play
-Console. Google collects it, not Aruna, and none of it contains the content of your entries.
+Console. Google collects it, not Aruna, and none of it contains the content of your entries or
+habits.
 
 - **Install statistics:** how many people installed and uninstalled the app, as totals by
   country, language, Android version, device model and carrier.
@@ -618,6 +650,15 @@ recordings and their durations, and the tags you create with their colors. An im
 taken with the camera but not yet saved to an entry also waits here until you decide ("Image
 metadata").
 
+**Your habits:** each habit's name and type (something you want to do or stop, a goal with an
+end date or a count, or a writing goal). Its frequency or target count and period, its start
+date and end date if any, its locked state, when you archived it if you did, its place in the
+list, and when it was created and last changed. The plans you write (when you will do it, or
+what you will do instead of what you want to stop), its reminder time and whether its name
+shows in the notification. For each day you mark, that day's count and the moment the mark
+last changed are stored. The days of a writing goal are not stored separately; they are worked
+out from your entries.
+
 **Your profile and settings:** the name you give the app and, if you choose one, your profile
 image; theme, color, font and text size, language, notification and privacy preferences; the
 reminder text you write yourself, the names and colors you give to moods, the favorite colors
@@ -625,14 +666,14 @@ you save for drawing, your recent searches, and the trash retention period.
 
 **Your backups:** the My backups section of the Backup and restore page holds the automatic
 backups, the backups you take yourself and the safety backups taken before a restore. Each one
-is a copy of your diary at the moment it was taken: your entries (locked entries included),
-images, audio recordings, settings and profile image. My backups is in the app's private
+is a copy of your diary at the moment it was taken: your entries and habits (locked ones
+included), images, audio recordings, settings and profile image. My backups is in the app's private
 storage, in a folder that Android leaves out of its own backup (Google Drive) and out of
 device-to-device transfer. Aruna does not additionally encrypt the backups there; they have
 the same protection as the live database (see "Protection on the device"). Copies written to
 the external folder, on the other hand, sit outside this storage, in the folder you choose
 (see "When data can leave your device"). Aruna also keeps brief records about the backups:
-each backup's time, size, entry and media counts and the name you give it; when and where you
+each backup's time, size, entry, habit and media counts and the name you give it; when and where you
 last moved a backup out of Aruna (the name of the app you chose or of the place you saved to);
 the external folder's address and name if you chose one; the times of automatic backups and of
 backup reminders; a summary that tells whether your diary has changed, from which no content
@@ -674,19 +715,19 @@ the app lock if you set one up.
 
 The app lock opens with a PIN or your device's biometrics and locks itself again after the
 delay you choose. While the app lock is on, on Android 13 and later the "recent apps" list does
-not show a preview of Aruna's screen. You can also lock individual entries.
+not show a preview of Aruna's screen. You can also lock individual entries and habits.
 
 **Your biometric data never reaches the app.** Android verifies your fingerprint or face; Aruna
 only sees the "verified" or "not verified" result.
 
-While the content of a locked entry is on screen, the app blocks screenshots, screen recording
+While the content of a locked entry or habit is on screen, the app blocks screenshots, screen recording
 and the "recent apps" preview; this protection is on by default and can be turned off in
 settings. There is also a separate switch that protects the whole app, off by default.
 
 **Android's cloud backup is disabled in the app:** your data is not included in a Google Drive
 backup. When you move to a new device, however, the operating system's device-to-device
 transfer may carry Aruna's data on devices from some manufacturers; you and the operating
-system start that, not Aruna. In such a transfer your entries, media (including images waiting
+system start that, not Aruna. In such a transfer your entries, habits, media (including images waiting
 to be saved to an entry), settings and the PIN hash are carried over; the backups in My backups
 are not, because they sit in a folder that Android leaves out of this transfer. Your recovery
 key and your saved backup password are not carried over either, because they are bound to the
@@ -706,8 +747,8 @@ cannot see").
 Fonts are embedded in the app and runtime font fetching is disabled. The app reads no personal
 data from your device. For appearance and scheduling it uses your system settings: display
 preferences such as language, light or dark theme, animation scales and reduced motion, the
-system color palette if you enable it, and your time zone so that reminders fire at the right
-hour. If you turn on Aruna's developer options, a diagnostic screen also shows your device's
+system color palette if you enable it, and your time zone so that notifications fire at the
+right hour. If you turn on Aruna's developer options, a diagnostic screen also shows your device's
 manufacturer and model; this is not stored or sent. For backups, it also reads the free space
 on your device and whether a screen lock is set up. None of these leave your device.
 
@@ -724,13 +765,14 @@ All of them except the app's own internal permission appear in the permission li
 The permissions it requests, and why:
 
 - `RECORD_AUDIO` - to add an audio recording to an entry; asked at the first recording.
-- `POST_NOTIFICATIONS` - to show reminders and the memory notification; asked the first time
-  you turn one of them on (on Android 13 and above; older versions do not ask for this
-  permission).
+- `POST_NOTIFICATIONS` - to show reminders, the memory notification and habit reminders; asked
+  the first time you turn one of them on (on Android 13 and above; older versions do not ask
+  for this permission).
 - `USE_BIOMETRIC` - to open the app lock with a fingerprint or face; granted at installation.
-- `RECEIVE_BOOT_COMPLETED` - to set pending reminders again after the device restarts; granted
-  at installation. Android calls this permission "run at startup"; at that moment Aruna only
-  sets the reminders again, and it has no service that keeps running in the background.
+- `RECEIVE_BOOT_COMPLETED` - to set pending notifications again after the device restarts;
+  granted at installation. Android calls this permission "run at startup"; at that moment
+  Aruna only sets the notifications again, and it has no service that keeps running in the
+  background.
 - `VIBRATE` - for notification vibration and haptic feedback; granted at installation.
 
 Two more permissions in the package are added by the libraries in use: `USE_FINGERPRINT` (the
@@ -764,9 +806,9 @@ If you decline a permission, only that feature stops working; the rest of the ap
 
 ### Notifications
 
-There are two kinds: the reminders you set, and the memory notification that brings back what
-you wrote on the same day in previous years. A reminder shows the text you wrote yourself or
-one of the app's ready-made texts.
+There are three kinds: the reminders you set, the memory notification that brings back what you
+wrote on the same day in previous years, and the habit reminders set when you pick a time for
+a habit. A reminder shows the text you wrote yourself or one of the app's ready-made texts.
 
 By default, the memory notification shows nothing from your entry: it carries a title such as
 "One year ago today" and a text such as "You have a memory from this day". You can turn on
@@ -774,17 +816,27 @@ showing a fragment of your entry in settings. If you do, Android's lock screen s
 whether that fragment appears on the lock screen: if your device has a screen lock and your
 lock screen is set to hide sensitive content, the fragment appears only after you unlock; if
 your lock screen shows the full content of notifications, the fragment appears on the lock
-screen too. The reminder text follows the same setting.
+screen too. The text of reminders and habit reminders follows the same setting.
 
 **Locked entries never enter the memory notification under any condition,** and they are not
 even counted in its "and N more" number. Turning the content setting on does not change this.
+
+By default, a habit reminder does not show the habit's name; it carries a general text such as
+"You have a habit for today". To have it show the name and the "When?" plan, turn on "Show the
+name in the notification" for that habit. **A locked habit's reminder always shows the general
+text, even with this setting on.**
+
+The text of a notification that has been set is kept in the app's private storage until it is
+shown or cancelled. So the name and plan of a habit with "Show the name in the notification" on
+also stay there for the notifications that are set; a locked habit's name is never written
+there.
 
 Notifications do not use the exact alarm permission; the system shows them at a suitable
 moment. They are produced inside your device and do not come from a server.
 
 ### When data can leave your device
 
-Your diary content leaves your device only in four ways, and you choose all of them. The app
+Your diary content and your habits leave your device only in four ways, and you choose all of them. The app
 never sends anything on its own; if you turned on the external folder, it writes copies only
 to that folder.
 
@@ -803,9 +855,9 @@ choose belongs to a cloud app or another app syncs it, the copies leave from the
 app's rules; likewise, when you use Save and pick another app's location in the window, that
 app's rules apply to the file.
 
-With Share and Save, a backup carries everything by default. Your unlocked entries always go
-in; you can leave out your locked entries, images, audio recordings and app settings
-(including your name and profile image). If you set up a PIN in Aruna, your identity is
+With Share and Save, a backup carries everything by default. Your unlocked entries and habits
+always go in; you can leave out your locked entries and habits, images, audio recordings and
+app settings (including your name and profile image). If you set up a PIN in Aruna, your identity is
 verified when you tap Share or Save and when you turn on or change the external folder; it is
 not asked again for each copy written to the external folder. **Protecting the backup with a
 password is the default choice:** a key is derived from your password with 600,000 iterations
@@ -816,8 +868,8 @@ you gave the backup, if any. You choose the password; if you choose to save it, 
 only on your device (see "What is stored on your device"), and if you do not, it does not keep
 it. If you lose the password, the file cannot be opened. If you turn password protection off,
 the file is written as a plain ZIP and anyone who opens it can see what is inside. Copies
-going to the external folder are always full backups (your locked entries and settings
-included) and are encrypted with your saved backup password. Your security keys (the PIN hash
+going to the external folder are always full backups (your locked entries, locked habits,
+and settings included) and are encrypted with your saved backup password. Your security keys (the PIN hash
 and your recovery key) and your backup password are not included in the backup. A file that
 has left the app is yours; you decide where it goes.
 
@@ -829,13 +881,14 @@ recording itself does not go into the PDF, only its duration. If you have given 
 the top right corner of the PDF carries an ownership line such as "From Ayşe's entries", and
 the name is also written into the "author" field of the document's properties. The PDF's file
 name contains the entry's title and date. If the "Hide mood" setting is on, the mood goes into
-neither the text nor the PDF. In the editor, when you select an entry's title, the menu that
-opens also lets you send the selected text to another app ("Share" or an app on your device
-such as a translator).
+neither the text nor the PDF. When you select an entry's title in the editor, or a habit's name
+or plan on its edit page, the menu that opens also lets you send the selected text to another
+app ("Share" or an app on your device such as a translator).
 
-**3. Copying.** When you select and copy an entry's text, or tap a copy button in the app (a
-link, the recovery key, the diagnostic records, the support address), the text goes to your
-device's clipboard; you decide where to paste it. The recovery key is written to the clipboard
+**3. Copying.** When you select and copy an entry's text or a habit's name and plan, the text
+goes to your device's clipboard. The app's copy buttons (a link, the recovery key, the
+diagnostic records, the support address) also write their text to the clipboard. You decide
+where to paste it. The recovery key is written to the clipboard
 marked as sensitive content; Android 13 and above do not show it in the copy preview.
 
 **4. Device-to-device transfer.** If you start Android's transfer while moving to a new device,
@@ -903,14 +956,20 @@ app's media folders (for the copies in backups, see below). Like any device, you
 old traces of deleted data in its storage for a while; other apps cannot reach these traces,
 and if your device is encrypted, they stay encrypted too.
 
-A permanently deleted entry stays in backups taken earlier: in the automatic backups in My
+When you delete a habit, it is permanently deleted with its marks right after you confirm;
+habits do not go to the trash. Aruna deletes them from the database file too and overwrites
+the space they freed. Permanently deleting all entries from Storage does not touch your
+habits; only the days of a writing goal start over, because they are worked out from your
+entries.
+
+A permanently deleted entry or habit stays in backups taken earlier: in the automatic backups in My
 backups until new automatic backups replace them, in the safety backup taken before a restore
 until the next restore, and in backups you take yourself or name until you delete them. As
 your diary keeps changing, replacing the automatic backups takes up to about 2 months; because
 an automatic backup is taken only when your diary has changed, older backups stay in place
 longer if you write rarely or turn automatic backup off.
 
-The deleted entry also stays in the copies in the external folder: while the external folder
+The deleted entry or habit also stays in the copies in the external folder: while the external folder
 is on, until Aruna's rotation replaces them; and if you turned the folder off, changed it, or
 chose it again after access to it was lost, in the older copies there until you delete them.
 It also stays in backups you shared or saved until you delete them. A copy of a backup you
