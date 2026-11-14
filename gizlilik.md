@@ -37,7 +37,7 @@ da yazıyor.
 #### Göremediklerim
 
 - **Cihazınızdaki notlarınız ve alışkanlıklarınız.** Notların başlıkları, yazıları, görselleri,
-  çizimleri, ses kayıtları, etiketleri ve ruh hâlleri; alışkanlıkların adları, planları ve
+  çizimleri, ses kayıtları, etiketleri ve ruh hâlleri; alışkanlıkların adları, açıklamaları ve
   işaretleri. Aruna'nın internet izni olmadığı için uygulama bunların hiçbirini internet
   üzerinden bana ya da başka bir yere gönderemez.
 - **PIN'iniz, kurtarma anahtarınız ve yedek parolanız.** Aruna üçünü de yalnızca cihazınızda
@@ -153,10 +153,10 @@ verisi").
 **Alışkanlıklarınız:** her alışkanlığın adı ve türü (yapmak ya da bırakmak istediğiniz bir şey,
 süreli hedef, sayılı hedef ya da yazma hedefi). Sıklığı ya da hedef sayısı ve dönemi, başlangıç
 ve varsa bitiş tarihi, kilit durumu, arşive aldıysanız arşivlenme zamanı, listedeki sırası,
-oluşturulma ve son değiştirilme zamanı. Yazdığınız planlar (ne zaman yapacağınız ya da
-bırakmak istediğiniz şeyin yerine ne yapacağınız), hatırlatma saati ve bildirimde adının
-görünüp görünmeyeceği. İşaretlediğiniz her gün için o günün sayısı ve işaretin son
-değiştiği an saklanır. Yazma hedefinin günleri ayrıca saklanmaz, notlarınızdan hesaplanır.
+oluşturulma ve son değiştirilme zamanı. Yazdığınız açıklama ya da bırakmak istediğiniz şeyin
+yerine ne yapacağınız, hatırlatma saati ve bildirimde adının görünüp görünmeyeceği.
+İşaretlediğiniz her gün için o günün sayısı ve işaretin son değiştiği an saklanır. Yazma
+hedefinin günleri ayrıca saklanmaz, notlarınızdan hesaplanır.
 
 **Profiliniz ve ayarlarınız:** uygulamaya verdiğiniz ad ve seçtiyseniz profil görseliniz;
 tema, renk, yazı tipi ve yazı boyutu, dil, bildirim ve gizlilik tercihleri; kendi yazdığınız
@@ -316,12 +316,12 @@ görünür. Hatırlatıcının ve alışkanlık hatırlatmasının metni de ayn�
 sayısına bile katılmaz. İçerik ayarının açık olması bunu değiştirmez.
 
 Alışkanlık hatırlatması varsayılan olarak alışkanlığın adını göstermez; "Bugün için bir
-alışkanlığın var" gibi genel bir metin taşır. Adını ve "Ne zaman?" planını göstermesi için o
+alışkanlığın var" gibi genel bir metin taşır. Adını ve açıklamasını göstermesi için o
 alışkanlıkta "Bildirimde adı göster"i açabilirsiniz. **Kilitli bir alışkanlığın hatırlatması
 bu ayar açık olsa da her zaman genel metni gösterir.**
 
 Kurulan bir bildirimin metni, gösterilene ya da iptal edilene kadar uygulamanın özel alanında
-saklanır. Bu yüzden "Bildirimde adı göster" açık bir alışkanlığın adı ve planı, kurulu
+saklanır. Bu yüzden "Bildirimde adı göster" açık bir alışkanlığın adı ve açıklaması, kurulu
 bildirimler için orada da durur; kilitli bir alışkanlığın adı oraya hiç yazılmaz.
 
 Bildirimler kesin alarm iznini kullanmaz; sistem onları uygun bir anda gösterir. Bildirimler
@@ -375,11 +375,11 @@ kaydının kendisi PDF'e girmez, yalnızca süresi yazar. Uygulamaya bir ad verd
 sağ üst köşesinde "Ayşe'nin notlarından" gibi bir sahiplik satırı bulunur ve ad, belgenin
 bilgilerindeki "yazar" alanına da yazılır. PDF'in dosya adında notun başlığı ve tarihi
 bulunur. "Ruh hâlini gizle" ayarı açıksa ruh hâli ne yazıya ne PDF'e girer. Bir notun
-başlığını editörde, bir alışkanlığın adını ya da planını düzenleme sayfasında seçtiğinizde
+başlığını editörde, bir alışkanlığın adını ya da açıklamasını düzenleme sayfasında seçtiğinizde
 açılan menüden seçili metni başka bir uygulamaya da gönderebilirsiniz ("Paylaş" ya da
 cihazınızdaki çeviri gibi bir uygulama).
 
-**3. Kopyalama.** Bir notun metnini ya da bir alışkanlığın adını ve planını seçip
+**3. Kopyalama.** Bir notun metnini ya da bir alışkanlığın adını ve açıklamasını seçip
 kopyaladığınızda metin cihazınızın panosuna gider. Uygulamadaki kopyalama düğmeleri de
 (bağlantı, kurtarma anahtarı, tanılama kaydı, destek adresi) metni panoya yazar. Oradan nereye
 yapıştıracağınıza siz karar verirsiniz. Kurtarma
@@ -539,7 +539,7 @@ do and whether it contains the content of your entries or habits.
 #### What I cannot see
 
 - **Your entries and habits on your device:** the entries' titles, text, images, drawings,
-  audio recordings, tags and moods; the habits' names, plans and marks. Because Aruna has no
+  audio recordings, tags and moods; the habits' names, descriptions and marks. Because Aruna has no
   internet permission, the app cannot send any of them over the internet to me or anywhere
   else.
 - **Your PIN, your recovery key and your backup password.** Aruna stores all three only on
@@ -653,11 +653,11 @@ metadata").
 **Your habits:** each habit's name and type (something you want to do or stop, a goal with an
 end date or a count, or a writing goal). Its frequency or target count and period, its start
 date and end date if any, its locked state, when you archived it if you did, its place in the
-list, and when it was created and last changed. The plans you write (when you will do it, or
-what you will do instead of what you want to stop), its reminder time and whether its name
-shows in the notification. For each day you mark, that day's count and the moment the mark
-last changed are stored. The days of a writing goal are not stored separately; they are worked
-out from your entries.
+list, and when it was created and last changed. The description you write, or what you will
+do instead of what you want to stop, its reminder time and whether its name shows in the
+notification. For each day you mark, that day's count and the moment the mark last changed are
+stored. The days of a writing goal are not stored separately; they are worked out from your
+entries.
 
 **Your profile and settings:** the name you give the app and, if you choose one, your profile
 image; theme, color, font and text size, language, notification and privacy preferences; the
@@ -822,12 +822,12 @@ screen too. The text of reminders and habit reminders follows the same setting.
 even counted in its "and N more" number. Turning the content setting on does not change this.
 
 By default, a habit reminder does not show the habit's name; it carries a general text such as
-"You have a habit for today". To have it show the name and the "When?" plan, turn on "Show the
+"You have a habit for today". To have it show the name and the description, turn on "Show the
 name in the notification" for that habit. **A locked habit's reminder always shows the general
 text, even with this setting on.**
 
 The text of a notification that has been set is kept in the app's private storage until it is
-shown or cancelled. So the name and plan of a habit with "Show the name in the notification" on
+shown or cancelled. So the name and description of a habit with "Show the name in the notification" on
 also stay there for the notifications that are set; a locked habit's name is never written
 there.
 
@@ -882,10 +882,10 @@ the top right corner of the PDF carries an ownership line such as "From Ayşe's 
 the name is also written into the "author" field of the document's properties. The PDF's file
 name contains the entry's title and date. If the "Hide mood" setting is on, the mood goes into
 neither the text nor the PDF. When you select an entry's title in the editor, or a habit's name
-or plan on its edit page, the menu that opens also lets you send the selected text to another
+or description on its edit page, the menu that opens also lets you send the selected text to another
 app ("Share" or an app on your device such as a translator).
 
-**3. Copying.** When you select and copy an entry's text or a habit's name and plan, the text
+**3. Copying.** When you select and copy an entry's text or a habit's name and description, the text
 goes to your device's clipboard. The app's copy buttons (a link, the recovery key, the
 diagnostic records, the support address) also write their text to the clipboard. You decide
 where to paste it. The recovery key is written to the clipboard
