@@ -151,12 +151,12 @@ kaydetmediğiniz bir görsel de siz karar verene kadar burada bekler ("Görselle
 verisi").
 
 **Alışkanlıklarınız:** her alışkanlığın adı ve türü (yapmak ya da bırakmak istediğiniz bir şey,
-süreli hedef, sayılı hedef ya da yazma hedefi). Sıklığı ya da hedef sayısı ve dönemi, başlangıç
-ve varsa bitiş tarihi, kilit durumu, arşive aldıysanız arşivlenme zamanı, listedeki sırası,
-oluşturulma ve son değiştirilme zamanı. Yazdığınız açıklama ya da bırakmak istediğiniz şeyin
-yerine ne yapacağınız, hatırlatma saati ve bildirimde adının görünüp görünmeyeceği.
-İşaretlediğiniz her gün için o günün sayısı ve işaretin son değiştiği an saklanır. Yazma
-hedefinin günleri ayrıca saklanmaz, notlarınızdan hesaplanır.
+bir hedef ya da yazma hedefi). Sıklığı ya da hedefin sayısı, birimi, dönemi ve nasıl sayıldığı;
+Bugün'de görünüp görünmeyeceği. Başlangıç ve varsa bitiş tarihi, kilit durumu, arşive aldıysanız
+arşivlenme zamanı, listedeki sırası, oluşturulma ve son değiştirilme zamanı. Yazdığınız açıklama
+ya da bırakmak istediğiniz şeyin yerine ne yapacağınız, hatırlatma saati ve bildirimde adının
+görünüp görünmeyeceği. İşaretlediğiniz her gün için o günün sayısı ya da miktarı ve işaretin son
+değiştiği an saklanır. Yazma hedefinin günleri ayrıca saklanmaz, notlarınızdan hesaplanır.
 
 **Profiliniz ve ayarlarınız:** uygulamaya verdiğiniz ad ve seçtiyseniz profil görseliniz;
 tema, renk, yazı tipi ve yazı boyutu, dil, bildirim ve gizlilik tercihleri; kendi yazdığınız
@@ -650,14 +650,14 @@ recordings and their durations, and the tags you create with their colors. An im
 taken with the camera but not yet saved to an entry also waits here until you decide ("Image
 metadata").
 
-**Your habits:** each habit's name and type (something you want to do or stop, a goal with an
-end date or a count, or a writing goal). Its frequency or target count and period, its start
-date and end date if any, its locked state, when you archived it if you did, its place in the
-list, and when it was created and last changed. The description you write, or what you will
-do instead of what you want to stop, its reminder time and whether its name shows in the
-notification. For each day you mark, that day's count and the moment the mark last changed are
-stored. The days of a writing goal are not stored separately; they are worked out from your
-entries.
+**Your habits:** each habit's name and type (something you want to do or stop, a goal, or a
+writing goal). Its frequency, or the goal's target, unit, period and how it is counted; whether
+it shows on Today. Its start date and end date if any, its locked state, when you archived it if
+you did, its place in the list, and when it was created and last changed. The description you
+write, or what you will do instead of what you want to stop, its reminder time and whether its
+name shows in the notification. For each day you mark, that day's count or amount and the moment
+the mark last changed are stored. The days of a writing goal are not stored separately; they are
+worked out from your entries.
 
 **Your profile and settings:** the name you give the app and, if you choose one, your profile
 image; theme, color, font and text size, language, notification and privacy preferences; the
