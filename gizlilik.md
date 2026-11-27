@@ -6,7 +6,7 @@
 
 ## Gizlilik politikası
 
-**Sürüm:** 1.9 · **Yürürlük:** 17 Kasım 2026
+**Sürüm:** 1.9 · **Yürürlük:** 27 Kasım 2026
 **İletişim:** support@hb4.aleeas.com
 
 ### Özet
@@ -139,7 +139,7 @@ yazabilirsiniz: **support@hb4.aleeas.com**
 ### Cihazınızda ne saklanıyor
 
 Uygulamanın sakladığı her şey, dış klasöre yazdığı yedek kopyaları dışında, cihazınızın
-uygulamaya ayrılmış özel alanındadır. Veritabanı dosyası, medya klasörleri ve Yedeklerim
+uygulamaya ayrılmış özel alanındadır. Veri tabanı dosyası, medya klasörleri ve Yedeklerim
 oradadır; başka uygulamalar oraya giremez.
 
 **Günlük içeriğiniz:** her notun başlığı, gövdesi (biçimlendirmesiyle birlikte), notun ait
@@ -151,24 +151,32 @@ kaydetmediğiniz bir görsel de siz karar verene kadar burada bekler ("Görselle
 verisi").
 
 **Alışkanlıklarınız:** her alışkanlığın adı ve türü (yapmak ya da bırakmak istediğiniz bir şey,
-bir hedef ya da yazma hedefi). Sıklığı ya da hedefin sayısı, birimi, dönemi ve nasıl sayıldığı;
-Bugün'de görünüp görünmeyeceği. Başlangıç ve varsa bitiş tarihi, kilit durumu, arşive aldıysanız
-arşivlenme zamanı, listedeki sırası, oluşturulma ve son değiştirilme zamanı. Yazdığınız açıklama
-ya da bırakmak istediğiniz şeyin yerine ne yapacağınız, hatırlatma saati ve bildirimde adının
-görünüp görünmeyeceği. İşaretlediğiniz her gün için o günün sayısı ya da miktarı ve işaretin son
-değiştiği an saklanır. Yazma hedefinin günleri ayrıca saklanmaz, notlarınızdan hesaplanır.
+bir hedef ya da yazma hedefi). Sıklığı ya da hedefin sayısı; günde kaç kez yapılacağı, birimi,
+dönemi ve nasıl sayıldığı; her dokunuşun 1 ekleyip eklemeyeceği, hedefin her dönem yeniden
+başlayıp başlamayacağı ve Bugün'de görünüp görünmeyeceği. Başlangıç ve varsa bitiş tarihi, kilit
+durumu, arşive aldıysanız arşivlenme zamanı, listedeki sırası, oluşturulma ve son değiştirilme
+zamanı. Yazdığınız açıklama ya da bırakmak istediğiniz şeyin yerine ne yapacağınız, hatırlatma
+saati ve bildirimde adının görünüp görünmeyeceği. Yapmak ya da bırakmak istediğiniz bir şeyde
+sıklığı ya da günlük sayıyı değiştirdiğinizde değişikliğin günü ve o güne kadarki kural
+saklanır. Her dönem yeniden başlayan hedefin sayısını değiştirdiğinizde de aynı bilgi saklanır.
+Verdiğiniz her aranın ilk ve son günü de saklanır; arşivde geçen süre de ara olarak kaydedilir.
+İşaretlediğiniz her gün için o günün sayısı ya da miktarı ve işaretin son değiştiği an saklanır.
+Yazma hedefinin günleri ayrıca saklanmaz, notlarınızdan hesaplanır.
 
-**Profiliniz ve ayarlarınız:** uygulamaya verdiğiniz ad ve seçtiyseniz profil görseliniz;
-tema, renk, yazı tipi ve yazı boyutu, dil, bildirim ve gizlilik tercihleri; kendi yazdığınız
+**Profiliniz ve ayarlarınız:** uygulamaya verdiğiniz ad ve seçtiyseniz profil görseliniz; tema,
+renk, yazı tipi ve yazı boyutu, dil, bildirim ve gizlilik tercihleri; kendi yazdığınız
 hatırlatıcı metni, ruh hâllerine verdiğiniz adlar ve renkler, çizimde kaydettiğiniz favori
-renkler, son aramalarınız ve çöp kutusunun saklama süresi.
+renkler, son aramalarınız ve çöp kutusunun saklama süresi. Alışkanlık gününün hangi saatte
+bittiği ve bir kez gösterilen ipuçlarından hangilerini gördüğünüz de bu ayarlarla saklanır.
+"Kilitli notlar ve alışkanlıklar" sayfasında son açtığınız sekme yalnızca bu cihazda saklanır,
+yedeğe girmez.
 
 **Yedekleriniz:** Yedekleme ve geri yükleme sayfasındaki Yedeklerim bölümünde otomatik
 yedekler, elle aldığınız yedekler ve geri yüklemeden önce alınan güvenlik yedekleri durur. Her
 biri, alındığı andaki günlüğünüzün bir kopyasıdır: notlarınız ve alışkanlıklarınız (kilitli
 olanlar dâhil), görselleriniz, ses kayıtlarınız, ayarlarınız ve profil görseliniz. Yedeklerim uygulamanın özel
 alanında, Android'in kendi yedeğine (Google Drive) ve cihazdan cihaza aktarıma almadığı bir
-klasördedir. Aruna oradaki yedekleri ayrıca şifrelemez; bu yedekler canlı veritabanıyla aynı korumaya
+klasördedir. Aruna oradaki yedekleri ayrıca şifrelemez; bu yedekler canlı veri tabanıyla aynı korumaya
 sahiptir ("Cihazda koruma"). Dış klasöre yazılan kopyalar ise bu alanın dışında, seçtiğiniz
 klasörde durur ("Verinin cihazınızdan çıkabileceği durumlar"). Aruna yedekler hakkında kısa
 kayıtlar da tutar: her yedeğin zamanı, boyutu, not, alışkanlık ve medya sayıları, ona verdiğiniz ad; bir
@@ -183,17 +191,22 @@ anahtarınız Android'in anahtar deposu (Keystore) ile şifrelenerek saklanır; 
 cihazınıza bağlıdır ve cihazınızı terk etmez. Yedek parolanızı kaydetmeyi seçerseniz o da
 Android'in anahtar deposuyla şifrelenerek yalnızca cihazınızda saklanır ve yedeğe girmez.
 
-**Tanılama:** uygulama bir hatayla karşılaşırsa cihazda tanılama için tutulan bir dosyaya
-teknik bir kayıt eklenir: zaman, uygulamanın sürümü, hatanın türü, iletisi, teknik izi ve
-hatanın çıktığı ekran. Ekran bilgisi yalnızca sayfanın genel adresidir (örneğin not detayı
-sayfası) ve üstünde bir panel, pencere ya da ayrı bir sayfa açıksa onun türünü söyler; hangi
-notta olduğunuzu söylemez, uygulama o sırada önde değilse "arka plan" yazar. Kayıtlarda notlarınız için bir
-alan yoktur; en çok 50 kayıt tutulur, eskisi silinir ve
-kayıtlar kendiliğinden hiçbir yere gönderilmez. Hatanın iletisi kayda yazılmadan önce süzülür:
-veri taşıyabilecek kısmı (örneğin bir notun ya da etiketin içeriği, bir dosya yolu) atılır,
-Aruna'nın tanımadığı bir hatanın iletisi hiç yazılmaz. Süzgeçten önceki sürümlerin yazdığı
-kayıtlar da açılışta süzülür; onlarda iletinin en çok ilk satırı kalır. Tanılama dosyasını
-göndermeden önce içini yine görebilirsiniz ("Verinin cihazınızdan çıkabileceği durumlar").
+**Tanılama:** Uygulama bir hatayla karşılaşırsa cihazda tanılama için tutulan bir dosyaya teknik
+bir kayıt eklenir. Kayıtta zaman, uygulamanın sürümü, hatanın türü, iletisi, teknik izi ve
+hatanın çıktığı ekran bulunur. Ekran bilgisi yalnızca sayfanın genel adresidir (örneğin not
+detayı sayfası) ve üstünde bir panel, pencere ya da ayrı bir sayfa açıksa onun türünü söyler;
+hangi notta olduğunuzu söylemez, uygulama o sırada önde değilse "arka plan" yazar. Kayıtlarda
+notlarınız için bir alan yoktur; en çok 50 kayıt tutulur, eskisi silinir ve kayıtlar
+kendiliğinden hiçbir yere gönderilmez. Hatanın iletisi kayda yazılmadan önce süzülür. Veri
+taşıyabilecek kısmı (örneğin bir notun ya da etiketin içeriği, bir dosya yolu) atılır. Aruna'nın
+tanımadığı bir hatanın iletisi hiç yazılmaz. Süzgeçten önceki sürümlerin yazdığı kayıtlar da
+açılışta süzülür; onlarda iletinin en çok ilk satırı kalır. Tanılama dosyasını göndermeden önce
+içini yine görebilirsiniz ("Verinin cihazınızdan çıkabileceği durumlar").
+Bildirimdeki düğmeye bastığınızda bir hata çıkarsa kayıt önce ayrı bir dosyaya yazılır.
+Uygulamayı açtığınızda ya da ona döndüğünüzde bu kayıt öbür kayıtlara katılır ve ayrı dosya
+silinir. Bu kayıtlarda ekran bilgisi yoktur. Kayıt bu dosyaya da yazılamazsa yalnızca hatanın
+türü ya da dosyaya yazmanın kendi hatası Android'in sistem günlüğüne yazılır; Aruna bu günlüğü
+okumaz ve hiçbir yere göndermez.
 
 **Saklanmayanlar:** e-posta adresiniz, telefon numaranız, konumunuz, kişileriniz, cihaz
 kimliğiniz ve reklam kimliğiniz. Bunların hiçbiri istenmez ve saklanmaz. İstisna, bir görselin
@@ -205,12 +218,14 @@ cihazınızdan çıkabileceği durumlar" bölümünde yazıyor.
 
 ### Cihazda koruma
 
-**Uygulama canlı veritabanını ayrıca şifrelemez.** Koruma şuradan gelir: Android'in
+**Uygulama canlı veri tabanını ayrıca şifrelemez.** Koruma şuradan gelir: Android'in
 cihaz şifrelemesi, Android'in uygulama kum havuzu (başka uygulamalar Aruna'nın dosyalarına
 erişemez) ve isterseniz kurduğunuz uygulama kilidi.
 
 Uygulama kilidi PIN ya da cihazınızın biyometrisiyle açılır ve seçtiğiniz süre sonunda
-kendiliğinden kilitlenir. Uygulama kilidi açıkken Android 13 ve üstünde "son uygulamalar"
+kendiliğinden kilitlenir. Uygulama kilidi açıkken PIN sormadan veri yazan tek yol alışkanlık
+hatırlatmasındaki düğmedir: Yalnızca o günün işaretini yazar, uygulamayı açmaz ve hiçbir şey
+göstermez ("Bildirimler"). Uygulama kilidi açıkken Android 13 ve üstünde "son uygulamalar"
 listesi Aruna'nın ekranını ön izleme olarak göstermez. Notları ve alışkanlıkları tek tek de
 kilitleyebilirsiniz.
 
@@ -301,8 +316,14 @@ Bir izni vermezseniz yalnızca o özellik çalışmaz; uygulamanın kalanı çal
 
 3 tür bildirim vardır: kurduğunuz hatırlatıcılar, geçmiş yıllarda aynı güne yazdıklarınızı
 hatırlatan anı bildirimi ve alışkanlıklarınız için saat seçtiğinizde kurulan alışkanlık
-hatırlatmaları. Hatırlatıcı, kendi yazdığınız metni ya da uygulamanın hazır metinlerinden
-birini gösterir.
+hatırlatmaları. Hatırlatıcı, kendi yazdığınız metni ya da uygulamanın hazır metinlerinden birini
+gösterir. Aynı dakikaya düşen ve adı gösterilmeyen alışkanlık hatırlatmaları tek bildirimde
+sayıyla gelir ("Bugün için 3 alışkanlığın var"); kilitli alışkanlıklar bu sayıya girer, adları
+girmez. "Kilitli notları ve alışkanlıkları tamamen gizle" açıksa kilitli alışkanlığın
+hatırlatması hiç kurulmaz, duran bildirimi de kalkar. Alışkanlık hatırlatması ait olduğu günün
+sonunda kendiliğinden kalkar. O günü uygulamadan işaretlediğinizde de kalkar; günde birden çok
+kez yaptığınız alışkanlıkta bunun için günün sayısı dolmalıdır. Geç gelen bir hatırlatma gün
+bittikten sonra da duruyorsa uygulamayı açtığınızda kalkar.
 
 Anı bildirimi varsayılan olarak notunuzdan hiçbir şey göstermez; "Geçen yıl bugün" gibi bir
 başlık ve "Bugüne denk düşen bir anın var" gibi bir metin taşır. Notunuzdan bir parça
@@ -311,6 +332,9 @@ görünmeyeceğini Android'in kilit ekranı ayarı belirler: cihazınızda ekran
 kilit ekranınız hassas içeriği gizleyecek şekilde ayarlıysa parça ancak kilit açılınca
 görünür; kilit ekranınız bildirimlerin tüm içeriğini gösteriyorsa parça kilit ekranında da
 görünür. Hatırlatıcının ve alışkanlık hatırlatmasının metni de aynı ayara göre görünür.
+Alışkanlık hatırlatmasındaki düğme de bu ayara uyar: Kilit ekranınız içeriği gösteriyorsa
+düğme de görünür ve cihazınızın kilidi açılmadan işaret yazar; içeriği gizliyorsa düğme
+görünmez.
 
 **Kilitli notlar anı bildirimine hiçbir koşulda girmez** ve bildirimdeki "ve N tane daha"
 sayısına bile katılmaz. İçerik ayarının açık olması bunu değiştirmez.
@@ -320,9 +344,21 @@ alışkanlığın var" gibi genel bir metin taşır. Adını ve açıklamasını
 alışkanlıkta "Bildirimde adı göster"i açabilirsiniz. **Kilitli bir alışkanlığın hatırlatması
 bu ayar açık olsa da her zaman genel metni gösterir.**
 
-Kurulan bir bildirimin metni, gösterilene ya da iptal edilene kadar uygulamanın özel alanında
-saklanır. Bu yüzden "Bildirimde adı göster" açık bir alışkanlığın adı ve açıklaması, kurulu
-bildirimler için orada da durur; kilitli bir alışkanlığın adı oraya hiç yazılmaz.
+Adı gösterilen ve kilitli olmayan hatırlatmada tek bir düğme vardır. Düğme çoğu alışkanlıkta
+"Yaptım" der; bırakmak istediğiniz şeyde "Uzak durdum", günde birden çok kez yaptığınız
+alışkanlıkta ya da sayıyla tuttuğunuz hedefte "1 ekle". Her eklemede miktar soran alışkanlıkta
+düğme yoktur. Düğmeye bastığınızda uygulama açılmaz. Aruna o hatırlatmanın gününe işareti arka
+planda yazar ve bildirimi kaldırır; o alışkanlığın artık gerekmeyen sonraki hatırlatmaları da
+kalkar (örneğin haftanın hedefi dolduysa o haftanınkiler). Bu arada alışkanlığı kilitlediyseniz,
+arşivlediyseniz, sildiyseniz ya da "Bildirimde adı göster"i kapattıysanız hiçbir şey yazılmaz.
+Adıyla duran bir hatırlatma, alışkanlığı sonradan kilitlerseniz ya da bu ayarı kapatırsanız
+genel metne döner.
+
+Kurulan bir bildirimin metni ve düğmesinin adı, gösterilene ya da iptal edilene kadar
+uygulamanın özel alanında saklanır. Bu yüzden "Bildirimde adı göster" açık bir alışkanlığın adı
+ve açıklaması, kurulu bildirimler için orada da durur; kilitli bir alışkanlığın adı oraya hiç
+yazılmaz. Aruna'nın bildirimi tanımak için onunla birlikte sakladığı bilgide alışkanlığın adı
+yoktur, yalnızca kimliği, günü ve saati vardır.
 
 Bildirimler kesin alarm iznini kullanmaz; sistem onları uygun bir anda gösterir. Bildirimler
 cihazınızın içinde üretilir, bir sunucudan gelmez.
@@ -440,16 +476,17 @@ Verileriniz siz silene ya da uygulamayı kaldırana kadar saklanır; süre sın�
 kalıcı olarak silinir; bu süreyi 7, 14, 30, 60 ya da 90 gün yapabilirsiniz. Çöp kutusunu
 kapatırsanız sildiğiniz bir not onayınızdan sonra hemen kalıcı olarak silinir. Çöp kutusundan
 tek tek ya da hepsini birden kalıcı olarak silebilirsiniz. Bir not kalıcı olarak silindiğinde
-Aruna metnini veritabanı dosyasından da siler ve boşalan yerin üzerine yazar; ona bağlı
+Aruna metnini veri tabanı dosyasından da siler ve boşalan yerin üzerine yazar; ona bağlı
 görsel, çizim ve ses dosyalarını da uygulamanın medya klasörlerinden kaldırır (yedeklerdeki
 kopyaları için aşağıya bakın). Her cihazda olduğu gibi, cihazınızın hafızası silinen verinin
 eski izlerini bir süre tutabilir; bu izlere başka uygulamalar ulaşamaz ve cihazınız şifreliyse
 onlar da şifreli durur.
 
-Sildiğiniz bir alışkanlık onayınızdan sonra işaretleriyle birlikte hemen kalıcı olarak silinir;
-alışkanlıklar çöp kutusuna gitmez. Aruna onları da veritabanı dosyasından siler ve
-boşalan yerin üzerine yazar. Depolama'dan bütün notları silmek alışkanlıklarınıza dokunmaz;
-yalnızca yazma hedefinin günleri notlarınızdan hesaplandığı için sıfırlanır.
+Sildiğiniz bir alışkanlık onayınızdan sonra işaretleri, kural değişiklikleri ve aralarıyla
+birlikte hemen kalıcı olarak silinir; alışkanlıklar çöp kutusuna gitmez. Aruna onları da veri
+tabanı dosyasından siler ve boşalan yerin üzerine yazar. Depolama'dan bütün notları silmek
+alışkanlıklarınıza dokunmaz; yalnızca yazma hedefinin günleri notlarınızdan hesaplandığı için
+sıfırlanır.
 
 Kalıcı olarak silinen bir not ya da alışkanlık, daha önce alınmış yedeklerde durmaya devam eder:
 Yedeklerim'deki otomatik yedeklerde yeni otomatik yedekler onların yerini alana kadar, geri
@@ -509,7 +546,7 @@ değişiklik o sürümün notlarında da yazılır.
 
 ## Privacy Policy
 
-**Version:** 1.9 · **Effective:** 17 November 2026
+**Version:** 1.9 · **Effective:** 27 November 2026
 **Contact:** support@hb4.aleeas.com
 
 ### Summary
@@ -651,18 +688,25 @@ taken with the camera but not yet saved to an entry also waits here until you de
 metadata").
 
 **Your habits:** each habit's name and type (something you want to do or stop, a goal, or a
-writing goal). Its frequency, or the goal's target, unit, period and how it is counted; whether
-it shows on Today. Its start date and end date if any, its locked state, when you archived it if
-you did, its place in the list, and when it was created and last changed. The description you
-write, or what you will do instead of what you want to stop, its reminder time and whether its
-name shows in the notification. For each day you mark, that day's count or amount and the moment
-the mark last changed are stored. The days of a writing goal are not stored separately; they are
-worked out from your entries.
+writing goal). Its frequency, or the goal's target; how many times a day it is done, its unit,
+period and how it is counted; whether each tap adds 1, whether the goal starts over every
+period, and whether it shows on Today. Its start date and end date if any, its locked state,
+when you archived it if you did, its place in the list, and when it was created and last
+changed. The description you write, or what you will do instead of what you want to stop, its
+reminder time and whether its name shows in the notification. When you change the frequency or
+the daily count of something you want to do or stop, or the target of a goal that starts over
+every period, the day of the change and the rule that applied until then are stored. The first
+and last day of each break you take are stored too; time spent in the archive is recorded as a
+break. For each day you mark, that day's count or amount and the moment the mark last changed
+are stored. The days of a writing goal are not stored separately; they are worked out from your
+entries.
 
 **Your profile and settings:** the name you give the app and, if you choose one, your profile
 image; theme, color, font and text size, language, notification and privacy preferences; the
 reminder text you write yourself, the names and colors you give to moods, the favorite colors
-you save for drawing, your recent searches, and the trash retention period.
+you save for drawing, your recent searches, the trash retention period, the time your habit day
+ends, and which one-time tips you have seen. The tab you last opened on the "Locked entries and
+habits" page is stored only on this device and does not go into backups.
 
 **Your backups:** the My backups section of the Backup and restore page holds the automatic
 backups, the backups you take yourself and the safety backups taken before a restore. Each one
@@ -685,19 +729,24 @@ recovery key is stored encrypted with Android's keystore; that key is bound to y
 never leaves it. If you choose to save your backup password, it too is stored encrypted with
 Android's keystore, only on your device, and it is not included in backups.
 
-**Diagnostics:** if the app hits an error, a technical record is added to a file kept on the
-device for diagnostics: the time, the app version, the error's type, its message, a technical
-trace and the screen where the error happened. The screen is only the page's general address
-(for example, the entry details page) and, if a panel, window or separate page is open on top
-of it, that one's type; it doesn't say which entry you were on, and it reads "arka plan" (background) if
-the app wasn't in the foreground. The records have no field for your entries; at most 50 are
-kept, older ones
-are dropped, and nothing is sent anywhere on its own. An error's message is filtered before it
-is written: the part that could carry data (for example, the content of an entry or a tag, or
-a file path) is dropped, and the message of an error Aruna does not recognize is not written
-at all. Records written by app versions from before this filter are also filtered when the app
-starts; at most the first line of their message is kept. You can still see inside the
-diagnostic file before you send it (see "When data can leave your device").
+**Diagnostics:** If the app hits an error, a technical record is added to a file kept on the
+device for diagnostics. The record holds the time, the app version, the error's type, its
+message, a technical trace and the screen where the error happened. The screen is only the
+page's general address (for example, the entry details page) and, if a panel, window or separate
+page is open on top of it, that one's type; it doesn't say which entry you were on, and it reads
+"arka plan" (background) if the app wasn't in the foreground. The records have no field for your
+entries; at most 50 are kept, older ones are dropped, and nothing is sent anywhere on its own.
+An error's message is filtered before it is written. The part that could carry data (for
+example, the content of an entry or a tag, or a file path) is dropped. The message of an error
+Aruna does not recognize is not written at all. Records written by app versions from before this
+filter are also filtered when the app starts; at most the first line of their message is kept.
+You can still see inside the diagnostic file before you send it (see "When data can leave your
+device").
+If an error happens when you press the button in a notification, the record is first written to
+a separate file. When you open the app or return to it, the record joins the others and the
+separate file is deleted. These records have no screen information. If the record cannot be
+written to that file either, only the error's type, or the error from writing the file itself,
+goes to Android's system log; Aruna does not read that log or send it anywhere.
 
 **Not stored:** your email address, phone number, location, contacts, device ID or advertising
 ID. None of these are requested or kept. The exception is a location that comes inside an
@@ -713,9 +762,12 @@ device".
 Android's device encryption, Android's app sandbox (other apps cannot reach Aruna's files), and
 the app lock if you set one up.
 
-The app lock opens with a PIN or your device's biometrics and locks itself again after the
-delay you choose. While the app lock is on, on Android 13 and later the "recent apps" list does
-not show a preview of Aruna's screen. You can also lock individual entries and habits.
+The app lock opens with a PIN or your device's biometrics and locks itself again after the delay
+you choose. The only way to write data without asking for the PIN while the app lock is on is
+the button in a habit reminder: it writes only that day's mark, does not open the app and shows
+nothing (see "Notifications"). While the app lock is on, on Android 13 and later the "recent
+apps" list does not show a preview of Aruna's screen. You can also lock individual entries and
+habits.
 
 **Your biometric data never reaches the app.** Android verifies your fingerprint or face; Aruna
 only sees the "verified" or "not verified" result.
@@ -807,8 +859,15 @@ If you decline a permission, only that feature stops working; the rest of the ap
 ### Notifications
 
 There are three kinds: the reminders you set, the memory notification that brings back what you
-wrote on the same day in previous years, and the habit reminders set when you pick a time for
-a habit. A reminder shows the text you wrote yourself or one of the app's ready-made texts.
+wrote on the same day in previous years, and the habit reminders set when you pick a time for a
+habit. A reminder shows the text you wrote yourself or one of the app's ready-made texts. Habit
+reminders that fall on the same minute and do not show a name come as one notification with a
+count ("You have 3 habits for today"); locked habits are counted, but their names are not shown.
+If "Hide locked entries and habits completely" is on, no reminder is set for a locked habit, and
+one already showing goes away. A habit reminder goes away on its own at the end of the day it
+belongs to. It also goes away when you mark that day in the app; for a habit you do several
+times a day, the day's count has to be reached first. If a late reminder is still showing after
+the day has ended, it goes away when you open the app.
 
 By default, the memory notification shows nothing from your entry: it carries a title such as
 "One year ago today" and a text such as "You have a memory from this day". You can turn on
@@ -816,7 +875,10 @@ showing a fragment of your entry in settings. If you do, Android's lock screen s
 whether that fragment appears on the lock screen: if your device has a screen lock and your
 lock screen is set to hide sensitive content, the fragment appears only after you unlock; if
 your lock screen shows the full content of notifications, the fragment appears on the lock
-screen too. The text of reminders and habit reminders follows the same setting.
+screen too. The text of reminders and habit reminders follows the same setting. So does the
+button in a habit reminder: if your lock screen shows the content, the button shows too and
+writes the mark without unlocking your device; if it hides the content, the button does not
+show.
 
 **Locked entries never enter the memory notification under any condition,** and they are not
 even counted in its "and N more" number. Turning the content setting on does not change this.
@@ -826,10 +888,21 @@ By default, a habit reminder does not show the habit's name; it carries a genera
 name in the notification" for that habit. **A locked habit's reminder always shows the general
 text, even with this setting on.**
 
-The text of a notification that has been set is kept in the app's private storage until it is
-shown or cancelled. So the name and description of a habit with "Show the name in the notification" on
-also stay there for the notifications that are set; a locked habit's name is never written
-there.
+A reminder that shows the name and is not locked has one button. For most habits it says "Done";
+for something you want to stop it says "Stayed away", and for a habit you do several times a day
+or a goal you count, "Add 1". A habit that asks for the amount each time you add has no button.
+Pressing the button does not open the app. Aruna writes the mark for that reminder's day in the
+background and removes the notification; that habit's later reminders that are no longer needed
+go away too (for example, the rest of the week once the week's target is reached). If you have
+locked, archived or deleted the habit, or turned off "Show the name in the notification" in the
+meantime, nothing is written. A reminder that shows the name turns to the general text if you
+later lock the habit or turn this setting off.
+
+The text of a notification that has been set, and the name of its button, are kept in the app's
+private storage until it is shown or cancelled. So the name and description of a habit with
+"Show the name in the notification" on also stay there for the notifications that are set; a
+locked habit's name is never written there. The information Aruna keeps with a notification to
+recognize it has no habit name; only the habit's ID, the day and the time.
 
 Notifications do not use the exact alarm permission; the system shows them at a suitable
 moment. They are produced inside your device and do not come from a server.
@@ -956,11 +1029,11 @@ app's media folders (for the copies in backups, see below). Like any device, you
 old traces of deleted data in its storage for a while; other apps cannot reach these traces,
 and if your device is encrypted, they stay encrypted too.
 
-When you delete a habit, it is permanently deleted with its marks right after you confirm;
-habits do not go to the trash. Aruna deletes them from the database file too and overwrites
-the space they freed. Permanently deleting all entries from Storage does not touch your
-habits; only the days of a writing goal start over, because they are worked out from your
-entries.
+When you delete a habit, it is permanently deleted with its marks, rule changes and breaks right
+after you confirm; habits do not go to the trash. Aruna deletes them from the database file too
+and overwrites the space they freed. Permanently deleting all entries from Storage does not
+touch your habits; only the days of a writing goal start over, because they are worked out from
+your entries.
 
 A permanently deleted entry or habit stays in backups taken earlier: in the automatic backups in My
 backups until new automatic backups replace them, in the safety backup taken before a restore
