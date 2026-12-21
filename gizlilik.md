@@ -6,7 +6,7 @@
 
 ## Gizlilik politikası
 
-**Sürüm:** 1.9 · **Yürürlük:** 27 Kasım 2026
+**Sürüm:** 1.10 · **Yürürlük:** 21 Aralık 2026
 **İletişim:** support@hb4.aleeas.com
 
 ### Özet
@@ -150,13 +150,13 @@ ve süreleri, oluşturduğunuz etiketler ve renkleri. Kamerayla çektiğiniz ve 
 kaydetmediğiniz bir görsel de siz karar verene kadar burada bekler ("Görsellerin üst
 verisi").
 
-**Alışkanlıklarınız:** her alışkanlığın adı ve türü (yapmak ya da bırakmak istediğiniz bir şey,
-bir hedef ya da yazma hedefi). Sıklığı ya da hedefin sayısı; günde kaç kez yapılacağı, birimi,
+**Alışkanlıklarınız:** her alışkanlığın adı, türü (yapmak ya da bırakmak istediğiniz bir şey,
+bir hedef ya da yazma hedefi), rengi ve seçtiyseniz simgesi. Sıklığı ya da hedefin sayısı; günde kaç kez yapılacağı, birimi,
 dönemi ve nasıl sayıldığı; her dokunuşun 1 ekleyip eklemeyeceği, hedefin her dönem yeniden
 başlayıp başlamayacağı ve Bugün'de görünüp görünmeyeceği. Başlangıç ve varsa bitiş tarihi, kilit
 durumu, arşive aldıysanız arşivlenme zamanı, listedeki sırası, oluşturulma ve son değiştirilme
 zamanı. Yazdığınız açıklama ya da bırakmak istediğiniz şeyin yerine ne yapacağınız, hatırlatma
-saati ve bildirimde adının görünüp görünmeyeceği. Yapmak ya da bırakmak istediğiniz bir şeyde
+saatleri ve günleri ile bildirimde adının görünüp görünmeyeceği. Yapmak ya da bırakmak istediğiniz bir şeyde
 sıklığı ya da günlük sayıyı değiştirdiğinizde değişikliğin günü ve o güne kadarki kural
 saklanır. Her dönem yeniden başlayan hedefin sayısını değiştirdiğinizde de aynı bilgi saklanır.
 Verdiğiniz her aranın ilk ve son günü de saklanır; arşivde geçen süre de ara olarak kaydedilir.
@@ -167,7 +167,8 @@ Yazma hedefinin günleri ayrıca saklanmaz, notlarınızdan hesaplanır.
 renk, yazı tipi ve yazı boyutu, dil, bildirim ve gizlilik tercihleri; kendi yazdığınız
 hatırlatıcı metni, ruh hâllerine verdiğiniz adlar ve renkler, çizimde kaydettiğiniz favori
 renkler, son aramalarınız ve çöp kutusunun saklama süresi. Alışkanlık gününün hangi saatte
-bittiği ve bir kez gösterilen ipuçlarından hangilerini gördüğünüz de bu ayarlarla saklanır.
+bittiği, Bugün ekranında işaretlediğiniz alışkanlığın kendi rengiyle dolup dolmayacağı ve bir
+kez gösterilen ipuçlarından hangilerini gördüğünüz de bu ayarlarla saklanır.
 "Kilitli notlar ve alışkanlıklar" sayfasında son açtığınız sekme yalnızca bu cihazda saklanır,
 yedeğe girmez.
 
@@ -321,9 +322,16 @@ gösterir. Aynı dakikaya düşen ve adı gösterilmeyen alışkanlık hatırlat
 sayıyla gelir ("Bugün için 3 alışkanlığın var"); kilitli alışkanlıklar bu sayıya girer, adları
 girmez. "Kilitli notları ve alışkanlıkları tamamen gizle" açıksa kilitli alışkanlığın
 hatırlatması hiç kurulmaz, duran bildirimi de kalkar. Alışkanlık hatırlatması ait olduğu günün
-sonunda kendiliğinden kalkar. O günü uygulamadan işaretlediğinizde de kalkar; günde birden çok
-kez yaptığınız alışkanlıkta bunun için günün sayısı dolmalıdır. Geç gelen bir hatırlatma gün
-bittikten sonra da duruyorsa uygulamayı açtığınızda kalkar.
+sonunda kendiliğinden kalkar. O günü uygulamadan işaretlediğinizde de kalkar. Günde birden çok
+kez yaptığınız alışkanlıkta tek saat seçtiyseniz hatırlatma günün sayısı dolunca kalkar. Birden
+çok saat seçtiyseniz
+önceki saatin hatırlatması sonraki saat gelince kalkar. Her saatin hatırlatması o saate kadar
+yapılması gereken sayı dolunca da kalkar. Örneğin günde 2 kez yaptığınız bir alışkanlıkta 8.00
+ile 20.00'yi seçtiyseniz sabahki hatırlatma ilk işaretle ya da en geç 20.00'de kalkar. Tek
+bildirimde sayıyla gelen hatırlatmalarda bu kurallar her alışkanlık için ayrı işler.
+Hatırlatması kalkan alışkanlık sayıdan düşer; bildirim, hepsi düşünce kalkar. Alışkanlık
+hatırlatmasına dokunduğunuzda uygulama açılır ve bildirim yerinde kalır. Geç gelen bir
+hatırlatma kalkması gereken saatten sonra da duruyorsa uygulamayı açtığınızda kalkar.
 
 Anı bildirimi varsayılan olarak notunuzdan hiçbir şey göstermez; "Geçen yıl bugün" gibi bir
 başlık ve "Bugüne denk düşen bir anın var" gibi bir metin taşır. Notunuzdan bir parça
@@ -546,7 +554,7 @@ değişiklik o sürümün notlarında da yazılır.
 
 ## Privacy Policy
 
-**Version:** 1.9 · **Effective:** 27 November 2026
+**Version:** 1.10 · **Effective:** 21 December 2026
 **Contact:** support@hb4.aleeas.com
 
 ### Summary
@@ -687,13 +695,13 @@ recordings and their durations, and the tags you create with their colors. An im
 taken with the camera but not yet saved to an entry also waits here until you decide ("Image
 metadata").
 
-**Your habits:** each habit's name and type (something you want to do or stop, a goal, or a
-writing goal). Its frequency, or the goal's target; how many times a day it is done, its unit,
+**Your habits:** each habit's name, type (something you want to do or stop, a goal, or a
+writing goal), color, and icon, if you choose one. Its frequency, or the goal's target; how many times a day it is done, its unit,
 period and how it is counted; whether each tap adds 1, whether the goal starts over every
 period, and whether it shows on Today. Its start date and end date if any, its locked state,
 when you archived it if you did, its place in the list, and when it was created and last
 changed. The description you write, or what you will do instead of what you want to stop, its
-reminder time and whether its name shows in the notification. When you change the frequency or
+reminder times and days, and whether its name shows in the notification. When you change the frequency or
 the daily count of something you want to do or stop, or the target of a goal that starts over
 every period, the day of the change and the rule that applied until then are stored. The first
 and last day of each break you take are stored too; time spent in the archive is recorded as a
@@ -705,7 +713,8 @@ entries.
 image; theme, color, font and text size, language, notification and privacy preferences; the
 reminder text you write yourself, the names and colors you give to moods, the favorite colors
 you save for drawing, your recent searches, the trash retention period, the time your habit day
-ends, and which one-time tips you have seen. The tab you last opened on the "Locked entries and
+ends, whether a habit you mark on the Today screen fills with its own color, and which one-time
+tips you have seen. The tab you last opened on the "Locked entries and
 habits" page is stored only on this device and does not go into backups.
 
 **Your backups:** the My backups section of the Backup and restore page holds the automatic
@@ -865,9 +874,17 @@ reminders that fall on the same minute and do not show a name come as one notifi
 count ("You have 3 habits for today"); locked habits are counted, but their names are not shown.
 If "Hide locked entries and habits completely" is on, no reminder is set for a locked habit, and
 one already showing goes away. A habit reminder goes away on its own at the end of the day it
-belongs to. It also goes away when you mark that day in the app; for a habit you do several
-times a day, the day's count has to be reached first. If a late reminder is still showing after
-the day has ended, it goes away when you open the app.
+belongs to. It also goes away when you mark that day in the app. If you chose one time for a
+habit you do several times a day, it goes away once you reach the day's count. If you chose
+several times, the reminder
+for one time goes away when the next one comes. Each reminder also goes away once you reach the
+count due by its time. For example, a habit you do twice a day can have reminders at 8:00 AM and
+8:00 PM. The morning reminder then goes away with your first mark, or at 8:00 PM at the latest.
+When reminders come as one notification with a count, these rules apply to each habit
+separately. A habit drops out of the count when its reminder would go away, and the notification
+goes away when none are left. Tapping a habit reminder opens the app and leaves the notification
+in place. If a late reminder is still showing after it should have gone away, it goes away when
+you open the app.
 
 By default, the memory notification shows nothing from your entry: it carries a title such as
 "One year ago today" and a text such as "You have a memory from this day". You can turn on
