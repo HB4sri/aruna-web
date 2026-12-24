@@ -6,7 +6,7 @@
 
 ## Gizlilik politikası
 
-**Sürüm:** 1.11 · **Yürürlük:** 24 Aralık 2026
+**Sürüm:** 1.11 · **Yürürlük:** 25 Aralık 2026
 **İletişim:** support@hb4.aleeas.com
 
 ### Özet
@@ -576,7 +576,7 @@ değişiklik o sürümün notlarında da yazılır.
 
 ## Privacy Policy
 
-**Version:** 1.11 · **Effective:** 24 December 2026
+**Version:** 1.11 · **Effective:** 25 December 2026
 **Contact:** support@hb4.aleeas.com
 
 ### Summary
