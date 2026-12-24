@@ -6,7 +6,7 @@
 
 ## Gizlilik politikası
 
-**Sürüm:** 1.10 · **Yürürlük:** 22 Aralık 2026
+**Sürüm:** 1.11 · **Yürürlük:** 24 Aralık 2026
 **İletişim:** support@hb4.aleeas.com
 
 ### Özet
@@ -152,9 +152,10 @@ verisi").
 
 **Alışkanlıklarınız:** her alışkanlığın adı, türü (yapmak ya da bırakmak istediğiniz bir şey,
 bir hedef ya da yazma hedefi), rengi ve seçtiyseniz simgesi. Sıklığı ya da hedefin sayısı; günde kaç kez yapılacağı, birimi,
-dönemi ve nasıl sayıldığı; her dokunuşun 1 ekleyip eklemeyeceği, hedefin her dönem yeniden
-başlayıp başlamayacağı ve Bugün'de görünüp görünmeyeceği. Başlangıç ve varsa bitiş tarihi, kilit
-durumu, arşive aldıysanız arşivlenme zamanı, listedeki sırası, oluşturulma ve son değiştirilme
+dönemi ve nasıl sayıldığı; her dokunuşun aynı miktarı ekleyip eklemeyeceği ile eklenecek
+miktar, hedefin her dönem yeniden başlayıp başlamayacağı ve Bugün'de görünüp görünmeyeceği.
+Başlangıç ve varsa bitiş tarihi, kilit durumu, arşive aldıysanız arşivlenme zamanı, listedeki
+sırası, oluşturulma ve son değiştirilme
 zamanı. Yazdığınız açıklama ya da bırakmak istediğiniz şeyin yerine ne yapacağınız, hatırlatma
 saatleri ve günleri ile bildirimde adının görünüp görünmeyeceği. Yapmak ya da bırakmak istediğiniz bir şeyde
 sıklığı ya da günlük sayıyı değiştirdiğinizde değişikliğin günü ve o güne kadarki kural
@@ -258,8 +259,8 @@ paketlenmemiştir. Google Play'in çökme raporları Aruna'dan değil Google'dan
 görürüm, ne göremem").
 
 Yazı tipleri uygulamanın içine gömülüdür ve çalışırken ağdan yazı tipi indirme kapalıdır.
-Uygulama cihazınızdan kişisel veri okumaz. Görünüm ve zamanlama için sistem ayarlarınızdan
-yararlanır: dil, açık ya da koyu tema, animasyon ölçekleri ve hareketi azaltma gibi görünüm
+Uygulama cihazınızdan kendiliğinden kişisel veri okumaz. Görünüm ve zamanlama için sistem
+ayarlarınızdan yararlanır: dil, açık ya da koyu tema, animasyon ölçekleri ve hareketi azaltma gibi görünüm
 tercihleri, açtıysanız sistemin renk paleti ve bildirimleri doğru saatte kurmak için saat
 diliminiz. Aruna'nın geliştirici seçeneklerini açtıysanız bir tanılama ekranı cihazınızın
 üreticisini ve modelini de gösterir; bu bilgi saklanmaz ve gönderilmez. Yedekleme için
@@ -279,8 +280,8 @@ kendi iç izni dışında hepsi izin listesinde görünür ("Kendiniz doğrulay�
 
 - `RECORD_AUDIO` - nota ses kaydı eklemek için; ilk kayıtta sorulur.
 - `POST_NOTIFICATIONS` - hatırlatıcıyı, anı bildirimini ve alışkanlık hatırlatmalarını
-  gösterebilmek için; birini ilk açtığınızda sorulur (Android 13 ve üstünde; daha eski
-  sürümlerde bu izin sorulmaz).
+  gösterebilmek için; birini ilk açtığınızda ya da hatırlatması olan bir alışkanlık
+  aktardığınızda sorulur (Android 13 ve üstünde; daha eski sürümlerde bu izin sorulmaz).
 - `USE_BIOMETRIC` - uygulama kilidini parmak izi ya da yüzle açmak için; kurulumda verilir.
 - `RECEIVE_BOOT_COMPLETED` - cihaz yeniden başladığında bekleyen bildirimleri yeniden kurmak
   için; kurulumda verilir. Android bu izni "başlangıçta çalıştırma" diye anar; Aruna o anda
@@ -305,9 +306,9 @@ listelerinde görünmez. Aruna bu uygulamaların listesini kullanmaz ve saklamaz
 seçtiğiniz uygulamanın adını okur, sayfada gösterir ve son dışarı yedeğin kaydında saklar.
 
 Görsel seçmek için izin istenmez: sistemin seçme ekranı açılır ve uygulamaya yalnızca
-seçtiğiniz görseller gelir. Geri yüklenecek yedek dosyasını seçerken, bir yedeği kaydederken
-ve dış klasörü seçerken de sistemin pencereleri kullanılır; Aruna yalnızca seçtiğiniz dosyaya
-ya da klasöre erişir. Fotoğraf çekmek istediğinizde cihazınızın kendi kamera uygulaması açılır
+seçtiğiniz görseller gelir. Geri yüklenecek ya da başka bir uygulamadan aktarılacak yedek
+dosyasını seçerken, bir yedeği kaydederken ve dış klasörü seçerken de sistemin pencereleri
+kullanılır; Aruna yalnızca seçtiğiniz dosyaya ya da klasöre erişir. Fotoğraf çekmek istediğinizde cihazınızın kendi kamera uygulaması açılır
 ve çektiğiniz kare uygulamaya döner; Aruna kameraya doğrudan erişmediği için kamera izni de
 istemez.
 
@@ -316,8 +317,8 @@ Bir izni vermezseniz yalnızca o özellik çalışmaz; uygulamanın kalanı çal
 ### Bildirimler
 
 3 tür bildirim vardır: kurduğunuz hatırlatıcılar, geçmiş yıllarda aynı güne yazdıklarınızı
-hatırlatan anı bildirimi ve alışkanlıklarınız için saat seçtiğinizde kurulan alışkanlık
-hatırlatmaları. Hatırlatıcı, kendi yazdığınız metni ya da uygulamanın hazır metinlerinden birini
+hatırlatan anı bildirimi ve alışkanlıklarınız için saat seçtiğinizde ya da hatırlatması olan
+bir alışkanlık aktardığınızda kurulan alışkanlık hatırlatmaları. Hatırlatıcı, kendi yazdığınız metni ya da uygulamanın hazır metinlerinden birini
 gösterir. Aynı dakikaya düşen ve adı gösterilmeyen alışkanlık hatırlatmaları tek bildirimde
 sayıyla gelir ("Bugün için 3 alışkanlığın var"); kilitli alışkanlıklar bu sayıya girer, adları
 girmez. "Kilitli notları ve alışkanlıkları tamamen gizle" açıksa kilitli alışkanlığın
@@ -349,12 +350,14 @@ sayısına bile katılmaz. İçerik ayarının açık olması bunu değiştirmez
 
 Alışkanlık hatırlatması varsayılan olarak alışkanlığın adını göstermez; "Bugün için bir
 alışkanlığın var" gibi genel bir metin taşır. Adını ve açıklamasını göstermesi için o
-alışkanlıkta "Bildirimde adı göster"i açabilirsiniz. **Kilitli bir alışkanlığın hatırlatması
-bu ayar açık olsa da her zaman genel metni gösterir.**
+alışkanlıkta "Bildirimde adı göster"i açabilirsiniz. Açıklama uzunsa ya da birden çok satırsa
+bildirimde yalnızca ad yazar. **Kilitli bir alışkanlığın hatırlatması bu ayar açık olsa da her
+zaman genel metni gösterir.**
 
 Adı gösterilen ve kilitli olmayan hatırlatmada tek bir düğme vardır. Düğme çoğu alışkanlıkta
 "Yaptım" der; bırakmak istediğiniz şeyde "Uzak durdum", günde birden çok kez yaptığınız
-alışkanlıkta ya da sayıyla tuttuğunuz hedefte "1 ekle". Her eklemede miktar soran alışkanlıkta
+alışkanlıkta ya da sayıyla tuttuğunuz hedefte "1 ekle". Alışkanlığın ya da hedefin birimi varsa
+düğmede eklenecek miktar yazar, örneğin "250 ml ekle". Her eklemede miktar soran alışkanlıkta
 düğme yoktur. Düğmeye bastığınızda uygulama açılmaz. Aruna o hatırlatmanın gününe işareti arka
 planda yazar ve bildirimi kaldırır; o alışkanlığın artık gerekmeyen sonraki hatırlatmaları da
 kalkar (örneğin haftanın hedefi dolduysa o haftanınkiler). Bu arada alışkanlığı kilitlediyseniz,
@@ -366,10 +369,29 @@ Kurulan bir bildirimin metni ve düğmesinin adı, gösterilene ya da iptal edil
 uygulamanın özel alanında saklanır. Bu yüzden "Bildirimde adı göster" açık bir alışkanlığın adı
 ve açıklaması, kurulu bildirimler için orada da durur; kilitli bir alışkanlığın adı oraya hiç
 yazılmaz. Aruna'nın bildirimi tanımak için onunla birlikte sakladığı bilgide alışkanlığın adı
-yoktur, yalnızca kimliği, günü ve saati vardır.
+yoktur; yalnızca kimliği, günü, saati ve düğme miktar ekliyorsa o miktar vardır.
 
 Bildirimler kesin alarm iznini kullanmaz; sistem onları uygun bir anda gösterir. Bildirimler
 cihazınızın içinde üretilir, bir sunucudan gelmez.
+
+### Başka bir uygulamadan aktarma
+
+Loop Alışkanlık Takip uygulamasındaki alışkanlıklarınızı Aruna'ya aktarabilirsiniz. Loop'un
+yedek dosyasını kendiniz seçersiniz ya da Loop'un paylaşma listesinden Aruna'ya gönderirsiniz.
+Aruna, Loop'un verisine kendisi ulaşamaz; yalnızca verdiğiniz dosyayı okur.
+
+Aruna dosyanın geçici bir kopyasını kendi özel alanına alır, içindeki alışkanlıkları okur ve
+kopyayı siler. Uygulama arada kapanırsa kopya bir sonraki açılışta silinir. Verdiğiniz dosya
+ve Loop'taki kayıtlarınız değişmez. Siz onaylamadan hiçbir şey eklenmez. Yalnızca seçtiğiniz
+alışkanlıklar alınır: adları, açıklamaları (açıklama yoksa soruları), sıklık ve hatırlatma gibi
+ayarları, işaretli günleri, miktarları ve araları. Loop'ta günlere yazdığınız notlar alınmaz.
+Aktarılan alışkanlıklar, Aruna'da oluşturduklarınız gibi saklanır ve yedeklerinize girer.
+
+Loop, paylaştığı yedeğin türünü ZIP olarak bildirir. Aruna bu yüzden, bir ZIP dosyası
+paylaştığınızda açılan listede görünür. Bunun için izin gerekmez; listeden Aruna'yı
+seçmezseniz dosya Aruna'ya gelmez. Gönderdiğiniz dosya Loop yedeği değilse Aruna ondan hiçbir
+şey almaz ve kopyasını saklamaz. Dosyayı gönderdiğinizde Aruna kilitliyse dosya, siz kilidi
+açtıktan sonra okunur.
 
 ### Verinin cihazınızdan çıkabileceği durumlar
 
@@ -554,7 +576,7 @@ değişiklik o sürümün notlarında da yazılır.
 
 ## Privacy Policy
 
-**Version:** 1.10 · **Effective:** 22 December 2026
+**Version:** 1.11 · **Effective:** 24 December 2026
 **Contact:** support@hb4.aleeas.com
 
 ### Summary
@@ -697,8 +719,9 @@ metadata").
 
 **Your habits:** each habit's name, type (something you want to do or stop, a goal, or a
 writing goal), color, and icon, if you choose one. Its frequency, or the goal's target; how many times a day it is done, its unit,
-period and how it is counted; whether each tap adds 1, whether the goal starts over every
-period, and whether it shows on Today. Its start date and end date if any, its locked state,
+period and how it is counted; whether each tap adds the same amount and what that amount is,
+whether the goal starts over every period, and whether it shows on Today. Its start date and
+end date if any, its locked state,
 when you archived it if you did, its place in the list, and when it was created and last
 changed. The description you write, or what you will do instead of what you want to stop, its
 reminder times and days, and whether its name shows in the notification. When you change the frequency or
@@ -806,7 +829,7 @@ in the app. Google Play's crash reports come from Google, not from Aruna (see "W
 cannot see").
 
 Fonts are embedded in the app and runtime font fetching is disabled. The app reads no personal
-data from your device. For appearance and scheduling it uses your system settings: display
+data from your device on its own. For appearance and scheduling it uses your system settings: display
 preferences such as language, light or dark theme, animation scales and reduced motion, the
 system color palette if you enable it, and your time zone so that notifications fire at the
 right hour. If you turn on Aruna's developer options, a diagnostic screen also shows your device's
@@ -827,8 +850,8 @@ The permissions it requests, and why:
 
 - `RECORD_AUDIO` - to add an audio recording to an entry; asked at the first recording.
 - `POST_NOTIFICATIONS` - to show reminders, the memory notification and habit reminders; asked
-  the first time you turn one of them on (on Android 13 and above; older versions do not ask
-  for this permission).
+  the first time you turn one of them on or when you import a habit that has a reminder (on
+  Android 13 and above; older versions do not ask for this permission).
 - `USE_BIOMETRIC` - to open the app lock with a fingerprint or face; granted at installation.
 - `RECEIVE_BOOT_COMPLETED` - to set pending notifications again after the device restarts;
   granted at installation. Android calls this permission "run at startup"; at that moment
@@ -858,8 +881,8 @@ backup outside Aruna.
 
 No permission is asked to pick an image: the system's picker opens and only the images you
 select reach the app. The system's windows are likewise used to choose a backup file to
-restore, to save a backup and to choose the external folder; Aruna can reach only the file or
-folder you choose. When you want to take a photo, your device's own camera app opens and the
+restore or to import from another app, to save a backup and to choose the external folder; Aruna
+can reach only the file or folder you choose. When you want to take a photo, your device's own camera app opens and the
 picture you take is returned to the app; because Aruna never accesses the camera directly, it
 does not ask for the camera permission either.
 
@@ -869,7 +892,7 @@ If you decline a permission, only that feature stops working; the rest of the ap
 
 There are three kinds: the reminders you set, the memory notification that brings back what you
 wrote on the same day in previous years, and the habit reminders set when you pick a time for a
-habit. A reminder shows the text you wrote yourself or one of the app's ready-made texts. Habit
+habit or import a habit that has a reminder. A reminder shows the text you wrote yourself or one of the app's ready-made texts. Habit
 reminders that fall on the same minute and do not show a name come as one notification with a
 count ("You have 3 habits for today"); locked habits are counted, but their names are not shown.
 If "Hide locked entries and habits completely" is on, no reminder is set for a locked habit, and
@@ -902,12 +925,14 @@ even counted in its "and N more" number. Turning the content setting on does not
 
 By default, a habit reminder does not show the habit's name; it carries a general text such as
 "You have a habit for today". To have it show the name and the description, turn on "Show the
-name in the notification" for that habit. **A locked habit's reminder always shows the general
-text, even with this setting on.**
+name in the notification" for that habit. If the description is long or has more than one line,
+the notification shows only the name. **A locked habit's reminder always shows the general text,
+even with this setting on.**
 
 A reminder that shows the name and is not locked has one button. For most habits it says "Done";
 for something you want to stop it says "Stayed away", and for a habit you do several times a day
-or a goal you count, "Add 1". A habit that asks for the amount each time you add has no button.
+or a goal you count, "Add 1". If the habit or goal has a unit, the button shows the amount it
+adds, such as "Add 250 ml". A habit that asks for the amount each time you add has no button.
 Pressing the button does not open the app. Aruna writes the mark for that reminder's day in the
 background and removes the notification; that habit's later reminders that are no longer needed
 go away too (for example, the rest of the week once the week's target is reached). If you have
@@ -919,10 +944,31 @@ The text of a notification that has been set, and the name of its button, are ke
 private storage until it is shown or cancelled. So the name and description of a habit with
 "Show the name in the notification" on also stay there for the notifications that are set; a
 locked habit's name is never written there. The information Aruna keeps with a notification to
-recognize it has no habit name; only the habit's ID, the day and the time.
+recognize it has no habit name; only the habit's ID, the day, the time, and the amount if the
+button adds one.
 
 Notifications do not use the exact alarm permission; the system shows them at a suitable
 moment. They are produced inside your device and do not come from a server.
+
+### Importing from another app
+
+You can import your habits from the Loop Habit Tracker app into Aruna. You choose Loop's
+backup file yourself, or you send it to Aruna from Loop's share list. Aruna cannot reach
+Loop's data on its own; it reads only the file you give it.
+
+Aruna makes a temporary copy of the file in its own private storage, reads the habits in it
+and deletes the copy. If the app closes in between, the copy is deleted the next time the app
+starts. The file you give Aruna and your data in Loop do not change. Nothing is added until you
+confirm. Only the habits you select are taken: their names, descriptions (or their questions,
+if they have no description), settings such as frequency and reminders, marked days, amounts,
+and breaks. Any text you added to days in Loop is not taken. Imported habits are stored like
+the ones you create in Aruna, and they go into your backups.
+
+Loop labels the backup it shares as a ZIP file. This is why Aruna appears in the list that
+opens when you share a ZIP file. It needs no permission for this, and if you do not choose
+Aruna in the list, the file does not reach it. If the file you send is not a Loop backup, Aruna
+takes nothing from it and does not keep a copy. If Aruna is locked when you send the file, it
+reads the file only after you unlock the app.
 
 ### When data can leave your device
 
