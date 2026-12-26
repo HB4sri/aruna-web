@@ -456,8 +456,8 @@ bazı üreticilerin cihazlarında Aruna'nın verisi de yeni cihaza taşınabilir
 koruma").
 
 **Tanılama dosyası.** Notlarınız değildir ama cihazınızdan çıkabilen bir dosyadır ve yalnızca
-siz isterseniz gider: sorun bildirirken e-postaya eklemeyi seçtiğinizde ya da Ayarlar > Yardım
-> Tanılama sayfasından paylaştığınızda ya da kopyaladığınızda. İçinde uygulamanın sürüm
+siz isterseniz gider: sorun bildirirken e-postaya eklemeyi seçtiğinizde ya da Ayarlar >
+Yardım > Tanılama sayfasından paylaştığınızda ya da kopyaladığınızda. İçinde uygulamanın sürüm
 numarası ve hata kayıtları (zaman, hatanın türü ve iletisi, teknik iz, hatanın çıktığı ekran)
 vardır; notlarınız için
 bir alan, görselleriniz, cihaz kimliğiniz ve cihaz modeliniz yoktur. Hata iletileri kayda
